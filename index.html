@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>有色金属冶炼行业图标库 - 铜冶炼专业图标集</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Microsoft YaHei', 'SimHei', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        header {
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .subtitle {
+            font-size: 1.2em;
+            opacity: 0.95;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 20px;
+            flex-wrap: wrap;
+        }
+
+        .stat-item {
+            background: rgba(255,255,255,0.2);
+            padding: 15px 25px;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .stat-number {
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        .stat-label {
+            font-size: 0.9em;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: #f5f5f5;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            border-bottom: 3px solid #ff6b35;
+        }
+
+        .nav-btn {
+            padding: 12px 24px;
+            background: white;
+            border: 2px solid #ff6b35;
+            color: #ff6b35;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        .nav-btn:hover, .nav-btn.active {
+            background: #ff6b35;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(255,107,53,0.3);
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        .category {
+            margin-bottom: 50px;
+        }
+
+        .category-title {
+            font-size: 1.8em;
+            color: #333;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #ff6b35;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .category-badge {
+            background: #ff6b35;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.6em;
+        }
+
+        .icon-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .icon-item {
+            background: #f9f9f9;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 20px;
+            text-align: center;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .icon-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border-color: #ff6b35;
+            background: white;
+        }
+
+        .icon-item img {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 10px;
+            filter: drop-shadow(2px 2px 4px rgba(0,0,0,0.1));
+        }
+
+        .icon-name {
+            font-size: 0.9em;
+            color: #666;
+            font-weight: 500;
+        }
+
+        .search-box {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .search-input {
+            width: 100%;
+            max-width: 500px;
+            padding: 15px 25px;
+            font-size: 1.1em;
+            border: 2px solid #ddd;
+            border-radius: 30px;
+            outline: none;
+            transition: all 0.3s;
+        }
+
+        .search-input:focus {
+            border-color: #ff6b35;
+            box-shadow: 0 0 15px rgba(255,107,53,0.2);
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 40px;
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            z-index: 1000;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal.active {
+            display: flex;
+        }
+
+        .modal-content {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            max-width: 600px;
+            text-align: center;
+        }
+
+        .modal-icon {
+            width: 200px;
+            height: 200px;
+            margin: 20px auto;
+        }
+
+        .close-btn {
+            background: #ff6b35;
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 1em;
+            margin-top: 20px;
+        }
+
+        .close-btn:hover {
+            background: #e55a2b;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 1.8em;
+            }
+
+            .icon-grid {
+                grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+                gap: 15px;
+            }
+
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏭 有色金属冶炼行业图标库</h1>
+            <p class="subtitle">铜冶炼专业图标集 - Copper Smelting Industry Icons</p>
+            <div class="stats">
+                <div class="stat-item">
+                    <div class="stat-number">103+</div>
+                    <div class="stat-label">专业图标</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">5</div>
+                    <div class="stat-label">主要分类</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">SVG</div>
+                    <div class="stat-label">矢量格式</div>
+                </div>
+            </div>
+        </header>
+
+        <nav>
+            <button class="nav-btn active" onclick="filterCategory('all')">全部图标</button>
+            <button class="nav-btn" onclick="filterCategory('equipment')">核心设备</button>
+            <button class="nav-btn" onclick="filterCategory('process')">工艺流程</button>
+            <button class="nav-btn" onclick="filterCategory('materials')">原料产品</button>
+            <button class="nav-btn" onclick="filterCategory('monitoring')">监测控制</button>
+            <button class="nav-btn" onclick="filterCategory('safety')">安全环保</button>
+        </nav>
+
+        <div class="content">
+            <div class="search-box">
+                <input type="text" class="search-input" placeholder="🔍 搜索图标名称..." onkeyup="searchIcons(this.value)">
+            </div>
+
+            <!-- 核心设备类 -->
+            <div class="category" data-category="equipment">
+                <h2 class="category-title">
+                    ⚙️ 核心设备类
+                    <span class="category-badge">30个</span>
+                </h2>
+                <div class="icon-grid" id="equipment-grid"></div>
+            </div>
+
+            <!-- 工艺流程类 -->
+            <div class="category" data-category="process">
+                <h2 class="category-title">
+                    🔄 工艺流程类
+                    <span class="category-badge">25个</span>
+                </h2>
+                <div class="icon-grid" id="process-grid"></div>
+            </div>
+
+            <!-- 原料产品类 -->
+            <div class="category" data-category="materials">
+                <h2 class="category-title">
+                    📦 原料产品类
+                    <span class="category-badge">20个</span>
+                </h2>
+                <div class="icon-grid" id="materials-grid"></div>
+            </div>
+
+            <!-- 监测控制类 -->
+            <div class="category" data-category="monitoring">
+                <h2 class="category-title">
+                    📊 监测控制类
+                    <span class="category-badge">15个</span>
+                </h2>
+                <div class="icon-grid" id="monitoring-grid"></div>
+            </div>
+
+            <!-- 安全环保类 -->
+            <div class="category" data-category="safety">
+                <h2 class="category-title">
+                    🛡️ 安全环保类
+                    <span class="category-badge">10个</span>
+                </h2>
+                <div class="icon-grid" id="safety-grid"></div>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2024 有色金属冶炼行业图标库 | 专为铜冶炼行业设计</p>
+            <p style="margin-top: 10px; opacity: 0.8;">SVG矢量图标 · 可自由缩放 · 适用于工业流程图、监控系统、培训材料</p>
+        </footer>
+    </div>
+
+    <div class="modal" id="iconModal">
+        <div class="modal-content">
+            <h2 id="modalTitle">图标详情</h2>
+            <img id="modalIcon" class="modal-icon" src="" alt="">
+            <p id="modalPath" style="color: #666; margin-top: 10px;"></p>
+            <button class="close-btn" onclick="closeModal()">关闭</button>
+        </div>
+    </div>
+
+    <script>
+        const icons = {
+            equipment: [
+                { name: '闪速炉', file: 'flash-furnace.svg' },
+                { name: '转炉', file: 'converter.svg' },
+                { name: '阳极炉', file: 'anode-furnace.svg' },
+                { name: '反射炉', file: 'reflector-furnace.svg' },
+                { name: '电解槽', file: 'electrolytic-cell.svg' },
+                { name: '熔炼炉', file: 'smelting-furnace.svg' },
+                { name: '精炼炉', file: 'refining-furnace.svg' },
+                { name: '烘干炉', file: 'drying-furnace.svg' },
+                { name: '焙烧炉', file: 'roasting-furnace.svg' },
+                { name: '回转窑', file: 'rotary-kiln.svg' },
+                { name: '鼓风炉', file: 'blast-furnace.svg' },
+                { name: '冷却塔', file: 'cooling-tower.svg' },
+                { name: '烟囱', file: 'chimney.svg' },
+                { name: '换热器', file: 'heat-exchanger.svg' },
+                { name: '冷凝器', file: 'condenser.svg' },
+                { name: '除尘器', file: 'dust-collector.svg' },
+                { name: '脱硫塔', file: 'desulfurization-tower.svg' },
+                { name: '储罐', file: 'storage-tank.svg' },
+                { name: '反应釜', file: 'reactor.svg' },
+                { name: '加热炉', file: 'heating-furnace.svg' },
+                { name: '造粒机', file: 'granulator.svg' },
+                { name: '破碎机', file: 'crusher.svg' },
+                { name: '研磨机', file: 'grinder.svg' },
+                { name: '输送带', file: 'conveyor-belt.svg' },
+                { name: '提升机', file: 'elevator.svg' },
+                { name: '搅拌器', file: 'mixer.svg' },
+                { name: '泵', file: 'pump.svg' },
+                { name: '风机', file: 'fan.svg' },
+                { name: '压缩机', file: 'compressor.svg' },
+                { name: '阀门', file: 'valve.svg' },
+                { name: '筛分机', file: 'screen.svg' },
+                { name: '浇铸机', file: 'casting-machine.svg' }
+            ],
+            process: [
+                { name: '原料接收', file: 'receiving.svg' },
+                { name: '配料', file: 'batching.svg' },
+                { name: '混合', file: 'mixing.svg' },
+                { name: '破碎', file: 'crushing.svg' },
+                { name: '筛分', file: 'screening.svg' },
+                { name: '烘干', file: 'drying.svg' },
+                { name: '焙烧', file: 'roasting.svg' },
+                { name: '熔炼', file: 'smelting.svg' },
+                { name: '吹炼', file: 'converting.svg' },
+                { name: '精炼', file: 'refining.svg' },
+                { name: '浇铸', file: 'casting.svg' },
+                { name: '电解', file: 'electrolysis.svg' },
+                { name: '冷却', file: 'cooling.svg' },
+                { name: '除渣', file: 'slag-removal.svg' },
+                { name: '烟气处理', file: 'gas-treatment.svg' },
+                { name: '废水处理', file: 'wastewater-treatment.svg' },
+                { name: '余热回收', file: 'heat-recovery.svg' },
+                { name: '物料输送', file: 'material-transport.svg' },
+                { name: '渣处理', file: 'slag-treatment.svg' },
+                { name: '尾气净化', file: 'tail-gas-purification.svg' },
+                { name: '产品包装', file: 'packaging.svg' },
+                { name: '质检', file: 'quality-inspection.svg' },
+                { name: '入库', file: 'warehousing-in.svg' },
+                { name: '出库', file: 'warehousing-out.svg' },
+                { name: '运输', file: 'transportation.svg' }
+            ],
+            materials: [
+                { name: '铜精矿', file: 'copper-concentrate.svg' },
+                { name: '铜矿石', file: 'copper-ore.svg' },
+                { name: '铜锭', file: 'copper-ingot.svg' },
+                { name: '电解铜', file: 'electrolytic-copper.svg' },
+                { name: '阳极铜', file: 'anode-copper.svg' },
+                { name: '阴极铜', file: 'cathode-copper.svg' },
+                { name: '铜粉', file: 'copper-powder.svg' },
+                { name: '铜液', file: 'molten-copper.svg' },
+                { name: '铜渣', file: 'copper-slag.svg' },
+                { name: '硫酸', file: 'sulfuric-acid.svg' },
+                { name: '氧气瓶', file: 'oxygen-cylinder.svg' },
+                { name: '燃料', file: 'fuel.svg' },
+                { name: '助剂', file: 'flux.svg' },
+                { name: '耐火材料', file: 'refractory.svg' },
+                { name: '焦炭', file: 'coke.svg' },
+                { name: '石灰石', file: 'limestone.svg' },
+                { name: '铁精矿', file: 'iron-concentrate.svg' },
+                { name: '金银', file: 'gold-silver.svg' },
+                { name: '硫精矿', file: 'sulfur-concentrate.svg' },
+                { name: '废铜', file: 'scrap-copper.svg' }
+            ],
+            monitoring: [
+                { name: '温度计', file: 'temperature-sensor.svg' },
+                { name: '压力表', file: 'pressure-gauge.svg' },
+                { name: '流量计', file: 'flow-meter.svg' },
+                { name: '液位计', file: 'level-gauge.svg' },
+                { name: '分析仪', file: 'analyzer.svg' },
+                { name: '控制柜', file: 'control-panel.svg' },
+                { name: '传感器', file: 'sensor.svg' },
+                { name: '摄像头', file: 'camera.svg' },
+                { name: '报警器', file: 'alarm.svg' },
+                { name: '仪表盘', file: 'dashboard.svg' },
+                { name: '数据采集', file: 'data-acquisition.svg' },
+                { name: 'PLC控制', file: 'plc-control.svg' },
+                { name: 'DCS系统', file: 'dcs-system.svg' },
+                { name: '监控屏', file: 'monitor-screen.svg' },
+                { name: '手持终端', file: 'handheld-terminal.svg' }
+            ],
+            safety: [
+                { name: '安全帽', file: 'safety-helmet.svg' },
+                { name: '防护服', file: 'protective-suit.svg' },
+                { name: '灭火器', file: 'fire-extinguisher.svg' },
+                { name: '紧急停止', file: 'emergency-stop.svg' },
+                { name: '烟气监测', file: 'gas-monitoring.svg' },
+                { name: '废水监测', file: 'wastewater-monitoring.svg' },
+                { name: '粉尘监测', file: 'dust-monitoring.svg' },
+                { name: '噪音监测', file: 'noise-monitoring.svg' },
+                { name: '环保标识', file: 'environmental-sign.svg' },
+                { name: '危险警告', file: 'danger-warning.svg' },
+                { name: '辐射警告', file: 'radiation-warning.svg' }
+            ]
+        };
+
+        function loadIcons() {
+            Object.keys(icons).forEach(category => {
+                const grid = document.getElementById(`${category}-grid`);
+                icons[category].forEach(icon => {
+                    const iconItem = document.createElement('div');
+                    iconItem.className = 'icon-item';
+                    iconItem.innerHTML = `
+                        <img src="${category}/${icon.file}" alt="${icon.name}" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Crect fill=%22%23ddd%22 width=%2264%22 height=%2264%22/%3E%3Ctext x=%2232%22 y=%2232%22 text-anchor=%22middle%22 fill=%22%23999%22%3E?%3C/text%3E%3C/svg%3E'">
+                        <div class="icon-name">${icon.name}</div>
+                    `;
+                    iconItem.onclick = () => showModal(icon.name, `${category}/${icon.file}`);
+                    grid.appendChild(iconItem);
+                });
+            });
+        }
+
+        function filterCategory(category) {
+            const categories = document.querySelectorAll('.category');
+            const buttons = document.querySelectorAll('.nav-btn');
+
+            buttons.forEach(btn => btn.classList.remove('active'));
+            event.target.classList.add('active');
+
+            if (category === 'all') {
+                categories.forEach(cat => cat.style.display = 'block');
+            } else {
+                categories.forEach(cat => {
+                    cat.style.display = cat.dataset.category === category ? 'block' : 'none';
+                });
+            }
+        }
+
+        function searchIcons(query) {
+            const items = document.querySelectorAll('.icon-item');
+            query = query.toLowerCase();
+
+            items.forEach(item => {
+                const name = item.querySelector('.icon-name').textContent.toLowerCase();
+                item.style.display = name.includes(query) ? 'block' : 'none';
+            });
+        }
+
+        function showModal(name, path) {
+            document.getElementById('modalTitle').textContent = name;
+            document.getElementById('modalIcon').src = path;
+            document.getElementById('modalPath').textContent = `路径: ${path}`;
+            document.getElementById('iconModal').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('iconModal').classList.remove('active');
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('iconModal');
+            if (event.target === modal) {
+                closeModal();
+            }
+        }
+
+        loadIcons();
+    </script>
+</body>
+</html>

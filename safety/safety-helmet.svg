@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 安全帽 Safety Helmet -->
+  <path d="M 16 40 Q 16 24 32 20 Q 48 24 48 40" fill="#ffeb3b" stroke="#f57c00" stroke-width="2"/>
+  <ellipse cx="32" cy="40" rx="16" ry="4" fill="#fdd835"/>
+  <path d="M 20 36 Q 20 28 32 24 Q 44 28 44 36" fill="#fff59d" opacity="0.5"/>
+  <rect x="14" y="40" width="4" height="8" rx="2" fill="#666" stroke="#424242" stroke-width="1"/>
+  <rect x="46" y="40" width="4" height="8" rx="2" fill="#666" stroke="#424242" stroke-width="1"/>
+  <circle cx="32" cy="28" r="2" fill="#f57c00"/>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "name": "@metallurgy-icons/react",
+  "version": "1.0.0",
+  "description": "React component library for metallurgy industry icons (copper smelting)",
+  "main": "index.js",
+  "module": "index.js",
+  "author": "Metallurgy Icons Team",
+  "license": "MIT",
+  "keywords": [
+    "react",
+    "icons",
+    "metallurgy",
+    "copper",
+    "smelting",
+    "industrial",
+    "svg"
+  ],
+  "peerDependencies": {
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0"
+  },
+  "dependencies": {
+    "prop-types": "^15.8.1"
+  },
+  "files": [
+    "index.js",
+    "MetallurgyIcon.jsx",
+    "../core/icons.json"
+  ]
+}

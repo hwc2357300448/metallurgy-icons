@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 压缩机 Compressor -->
+  <defs>
+    <linearGradient id="compGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#5c6bc0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3949ab;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 压缩机本体 -->
+  <ellipse cx="32" cy="50" rx="20" ry="6" fill="#283593" stroke="#1a237e" stroke-width="1"/>
+  <rect x="12" y="22" width="40" height="28" fill="url(#compGrad)" stroke="#1a237e" stroke-width="2"/>
+  <ellipse cx="32" cy="22" rx="20" ry="6" fill="#5c6bc0" stroke="#1a237e" stroke-width="2"/>
+  <!-- 压缩腔 -->
+  <ellipse cx="32" cy="36" rx="14" ry="4" fill="#7986cb" opacity="0.4"/>
+  <!-- 活塞/转子 -->
+  <rect x="26" y="30" width="12" height="8" fill="#424242" stroke="#212121" stroke-width="1"/>
+  <circle cx="32" cy="34" r="3" fill="#666"/>
+  <!-- 冷却鳍片 -->
+  <line x1="14" y1="26" x2="10" y2="26" stroke="#90caf9" stroke-width="2"/>
+  <line x1="14" y1="30" x2="10" y2="30" stroke="#90caf9" stroke-width="2"/>
+  <line x1="14" y1="34" x2="10" y2="34" stroke="#90caf9" stroke-width="2"/>
+  <line x1="14" y1="38" x2="10" y2="38" stroke="#90caf9" stroke-width="2"/>
+  <line x1="14" y1="42" x2="10" y2="42" stroke="#90caf9" stroke-width="2"/>
+  <line x1="50" y1="26" x2="54" y2="26" stroke="#90caf9" stroke-width="2"/>
+  <line x1="50" y1="30" x2="54" y2="30" stroke="#90caf9" stroke-width="2"/>
+  <line x1="50" y1="34" x2="54" y2="34" stroke="#90caf9" stroke-width="2"/>
+  <line x1="50" y1="38" x2="54" y2="38" stroke="#90caf9" stroke-width="2"/>
+  <line x1="50" y1="42" x2="54" y2="42" stroke="#90caf9" stroke-width="2"/>
+  <!-- 进气口 -->
+  <rect x="4" y="40" width="10" height="6" fill="#64b5f6" stroke="#1976d2" stroke-width="1"/>
+  <text x="8" y="44" font-size="5" fill="#fff" text-anchor="middle">IN</text>
+  <!-- 出气口 -->
+  <rect x="50" y="18" width="10" height="6" fill="#f44336" stroke="#c62828" stroke-width="1"/>
+  <text x="54" y="22" font-size="5" fill="#fff" text-anchor="middle">OUT</text>
+  <!-- 压力表 -->
+  <circle cx="32" cy="16" r="4" fill="#fff" stroke="#333" stroke-width="1"/>
+  <path d="M 32 16 L 34 14" stroke="#e53935" stroke-width="1"/>
+  <text x="32" y="12" font-size="4" fill="#333" text-anchor="middle">PSI</text>
+</svg>

@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 提升机 Elevator -->
+  <defs>
+    <linearGradient id="elevatorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#607d8b;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#455a64;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 机架 -->
+  <rect x="22" y="10" width="20" height="48" rx="2" fill="url(#elevatorGrad)" stroke="#37474f" stroke-width="2"/>
+  <!-- 轨道 -->
+  <rect x="24" y="12" width="3" height="44" fill="#78909c" opacity="0.4"/>
+  <rect x="37" y="12" width="3" height="44" fill="#78909c" opacity="0.4"/>
+  <!-- 顶部滑轮 -->
+  <circle cx="32" cy="14" r="5" fill="#546e7a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="32" cy="14" r="3" fill="#78909c"/>
+  <circle cx="32" cy="14" r="1.5" fill="#263238"/>
+  <!-- 底部滑轮 -->
+  <circle cx="32" cy="54" r="5" fill="#546e7a" stroke="#263238" stroke-width="1.5"/>
+  <circle cx="32" cy="54" r="3" fill="#78909c"/>
+  <circle cx="32" cy="54" r="1.5" fill="#263238"/>
+  <!-- 料斗1 -->
+  <polygon points="26,24 32,22 38,24 38,30 26,30" fill="#8d6e63" stroke="#5d4037" stroke-width="1.5"/>
+  <rect x="28" y="28" width="8" height="2" fill="#a1887f"/>
+  <!-- 料斗2 -->
+  <polygon points="26,38 32,36 38,38 38,44 26,44" fill="#8d6e63" stroke="#5d4037" stroke-width="1.5"/>
+  <rect x="28" y="42" width="8" height="2" fill="#a1887f"/>
+  <!-- 链条/皮带 -->
+  <rect x="30" y="16" width="1.5" height="40" fill="#333" opacity="0.7"/>
+  <rect x="32.5" y="16" width="1.5" height="40" fill="#333" opacity="0.7"/>
+  <!-- 物料 -->
+  <ellipse cx="32" cy="26" rx="4" ry="2" fill="#6d4c41" opacity="0.6"/>
+  <ellipse cx="32" cy="40" rx="4" ry="2" fill="#6d4c41" opacity="0.6"/>
+  <!-- 方向箭头 -->
+  <path d="M 46 44 L 46 20" stroke="#4caf50" stroke-width="2" marker-end="url(#arrowUp)"/>
+  <defs>
+    <marker id="arrowUp" markerWidth="10" markerHeight="10" refX="5" refY="2" orient="auto">
+      <polygon points="5 0, 10 6, 0 6" fill="#4caf50"/>
+    </marker>
+  </defs>
+</svg>

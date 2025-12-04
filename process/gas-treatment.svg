@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 烟气处理 Gas Treatment -->
+  <rect x="20" y="16" width="24" height="38" fill="#80cbc4" stroke="#00897b" stroke-width="2"/>
+  <ellipse cx="32" cy="24" rx="10" ry="2" fill="#26a69a" opacity="0.6"/>
+  <ellipse cx="32" cy="32" rx="10" ry="2" fill="#26a69a" opacity="0.6"/>
+  <ellipse cx="32" cy="40" rx="10" ry="2" fill="#26a69a" opacity="0.6"/>
+  <rect x="10" y="44" width="12" height="6" fill="#ff9800"/>
+  <polygon points="10,47 6,47 8,44 8,50" fill="#ffb74d"/>
+  <rect x="42" y="12" width="12" height="6" fill="#4caf50"/>
+  <polygon points="54,15 58,15 56,12 56,18" fill="#81c784"/>
+</svg>

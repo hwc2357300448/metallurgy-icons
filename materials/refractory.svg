@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 耐火材料 Refractory -->
+  <rect x="16" y="24" width="12" height="8" fill="#d84315" stroke="#bf360c" stroke-width="1"/>
+  <rect x="28" y="24" width="12" height="8" fill="#e64a19" stroke="#bf360c" stroke-width="1"/>
+  <rect x="40" y="24" width="12" height="8" fill="#d84315" stroke="#bf360c" stroke-width="1"/>
+  <rect x="16" y="32" width="12" height="8" fill="#e64a19" stroke="#bf360c" stroke-width="1"/>
+  <rect x="28" y="32" width="12" height="8" fill="#d84315" stroke="#bf360c" stroke-width="1"/>
+  <rect x="40" y="32" width="12" height="8" fill="#e64a19" stroke="#bf360c" stroke-width="1"/>
+  <rect x="16" y="40" width="12" height="8" fill="#d84315" stroke="#bf360c" stroke-width="1"/>
+  <rect x="28" y="40" width="12" height="8" fill="#e64a19" stroke="#bf360c" stroke-width="1"/>
+  <rect x="40" y="40" width="12" height="8" fill="#d84315" stroke="#bf360c" stroke-width="1"/>
+  <text x="32" y="20" font-size="6" fill="#d84315" text-anchor="middle" font-weight="bold">REFRACTORY</text>
+</svg>

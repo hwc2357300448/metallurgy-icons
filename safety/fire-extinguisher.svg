@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 灭火器 Fire Extinguisher -->
+  <ellipse cx="32" cy="52" rx="8" ry="3" fill="#666"/>
+  <rect x="24" y="24" width="16" height="28" rx="2" fill="#f44336" stroke="#c62828" stroke-width="2"/>
+  <rect x="28" y="18" width="8" height="6" fill="#c62828" stroke="#b71c1c" stroke-width="1"/>
+  <circle cx="32" cy="21" r="2" fill="#fff"/>
+  <rect x="26" y="32" width="12" height="16" fill="#e53935" opacity="0.3"/>
+  <text x="32" y="42" font-size="8" fill="#fff" text-anchor="middle" font-weight="bold">FIRE</text>
+  <rect x="30" y="12" width="4" height="6" fill="#666" stroke="#424242" stroke-width="1"/>
+  <circle cx="32" cy="12" r="2" fill="#888"/>
+</svg>

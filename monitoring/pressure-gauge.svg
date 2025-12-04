@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 压力表 Pressure Gauge -->
+  <circle cx="32" cy="36" r="18" fill="#fff" stroke="#333" stroke-width="2"/>
+  <circle cx="32" cy="36" r="14" fill="#f5f5f5"/>
+  <path d="M 32 36 L 38 28" stroke="#e53935" stroke-width="2"/>
+  <circle cx="32" cy="36" r="2" fill="#333"/>
+  <line x1="32" y1="22" x2="32" y2="24" stroke="#333" stroke-width="1"/>
+  <line x1="44" y1="30" x2="42" y2="31" stroke="#333" stroke-width="1"/>
+  <line x1="46" y1="36" x2="44" y2="36" stroke="#333" stroke-width="1"/>
+  <line x1="44" y1="42" x2="42" y2="41" stroke="#333" stroke-width="1"/>
+  <text x="32" y="48" font-size="6" fill="#333" text-anchor="middle">PSI</text>
+  <rect x="28" y="52" width="8" height="6" fill="#666" stroke="#424242" stroke-width="1"/>
+</svg>

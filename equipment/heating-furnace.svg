@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 加热炉 Heating Furnace -->
+  <defs>
+    <linearGradient id="heatGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#ff5722;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#ff6f00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ff5722;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 炉体 -->
+  <rect x="10" y="22" width="44" height="30" rx="2" fill="url(#heatGrad)" stroke="#d84315" stroke-width="2"/>
+  <!-- 加热区 -->
+  <rect x="14" y="26" width="36" height="22" fill="#bf360c" opacity="0.3"/>
+  <!-- 加热元件（电阻丝） -->
+  <path d="M 18 32 Q 22 28 26 32 T 34 32 T 42 32 T 46 32" stroke="#ffeb3b" stroke-width="2.5" fill="none"/>
+  <path d="M 18 38 Q 22 34 26 38 T 34 38 T 42 38 T 46 38" stroke="#ffeb3b" stroke-width="2.5" fill="none"/>
+  <path d="M 18 44 Q 22 40 26 44 T 34 44 T 42 44 T 46 44" stroke="#ffeb3b" stroke-width="2.5" fill="none"/>
+  <!-- 加热光晕 -->
+  <ellipse cx="32" cy="38" rx="16" ry="8" fill="#ff6f00" opacity="0.2"/>
+  <ellipse cx="32" cy="38" rx="12" ry="6" fill="#ff9800" opacity="0.2"/>
+  <!-- 工件 -->
+  <rect x="24" y="36" width="16" height="4" fill="#9e9e9e" stroke="#616161" stroke-width="1"/>
+  <rect x="24" y="36" width="16" height="4" fill="#ff9800" opacity="0.3"/>
+  <!-- 温控面板 -->
+  <rect x="52" y="26" width="8" height="18" fill="#424242" stroke="#212121" stroke-width="1.5"/>
+  <rect x="54" y="28" width="4" height="3" fill="#4caf50"/>
+  <text x="56" y="34" font-size="5" fill="#fff" text-anchor="middle">1200</text>
+  <text x="56" y="38" font-size="4" fill="#fff" text-anchor="middle">°C</text>
+  <circle cx="56" cy="41" r="1.5" fill="#f44336"/>
+  <!-- 炉门 -->
+  <rect x="8" y="30" width="4" height="12" fill="#666" stroke="#424242" stroke-width="1"/>
+  <circle cx="9" cy="36" r="1" fill="#ffeb3b"/>
+  <!-- 烟囱 -->
+  <rect x="28" y="14" width="8" height="8" fill="#757575" stroke="#424242" stroke-width="1"/>
+  <circle cx="32" cy="10" r="2" fill="#9e9e9e" opacity="0.5"/>
+</svg>

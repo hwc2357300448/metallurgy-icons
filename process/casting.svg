@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 浇铸 Casting -->
+  <path d="M 18 18 L 16 28 L 30 28 L 28 18 Z" fill="#ff6f00" stroke="#e65100" stroke-width="2"/>
+  <ellipse cx="23" cy="26" rx="5" ry="2" fill="#ffa726" opacity="0.9"/>
+  <path d="M 18 28 Q 20 32 22 36 L 24 44" stroke="#ff6f00" stroke-width="3" fill="none" opacity="0.8"/>
+  <rect x="16" y="44" width="16" height="10" fill="#616161" stroke="#424242" stroke-width="2"/>
+  <rect x="18" y="48" width="12" height="4" fill="#cd7f32"/>
+</svg>

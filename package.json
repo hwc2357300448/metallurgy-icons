@@ -1,0 +1,96 @@
+{
+  "name": "metallurgy-icons",
+  "version": "1.0.0",
+  "description": "Professional icon library for metallurgy industry (copper smelting) with Vue 3 and React components",
+  "main": "dist/index.cjs.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "equipment",
+    "process",
+    "materials",
+    "monitoring",
+    "safety",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "import": "./dist/index.esm.js",
+      "require": "./dist/index.cjs.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./vue": "./dist/vue/index.js",
+    "./react": "./dist/react/index.js",
+    "./icons.json": "./dist/icons.json",
+    "./icons/*": "./*/",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "npm run build:core && npm run copy-components",
+    "build:core": "rollup -c rollup.config.core.js",
+    "copy-components": "node scripts/copy-components.js",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"No tests yet\""
+  },
+  "keywords": [
+    "icons",
+    "metallurgy",
+    "copper",
+    "smelting",
+    "industrial",
+    "vue",
+    "react",
+    "svg",
+    "icon-library",
+    "冶炼",
+    "铜冶炼",
+    "工业图标"
+  ],
+  "author": {
+    "name": "Metallurgy Icons Team",
+    "email": "contact@metallurgy-icons.com"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/metallurgy-icons.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/metallurgy-icons/issues"
+  },
+  "homepage": "https://github.com/your-username/metallurgy-icons#readme",
+  "peerDependencies": {
+    "react": "^16.8.0 || ^17.0.0 || ^18.0.0",
+    "vue": "^3.0.0"
+  },
+  "peerDependenciesMeta": {
+    "vue": {
+      "optional": true
+    },
+    "react": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "prop-types": "^15.8.1"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^25.0.8",
+    "@rollup/plugin-json": "^6.1.0",
+    "@rollup/plugin-node-resolve": "^15.3.1",
+    "@rollup/plugin-terser": "^0.4.4",
+    "@vitejs/plugin-vue": "^5.0.0",
+    "react": "^18.2.0",
+    "rollup": "^4.53.3",
+    "rollup-plugin-copy": "^3.5.0",
+    "rollup-plugin-vue": "^6.0.0",
+    "typescript": "^5.3.3",
+    "vue": "^3.4.0"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}

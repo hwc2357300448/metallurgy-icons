@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 焦炭 Coke -->
+  <path d="M 20 46 L 16 34 L 22 24 L 30 20 L 38 22 L 46 30 L 48 40 L 42 48 Z" fill="#212121" stroke="#000" stroke-width="2"/>
+  <ellipse cx="28" cy="32" rx="3" ry="2" fill="#424242"/>
+  <ellipse cx="36" cy="36" rx="4" ry="3" fill="#424242"/>
+  <circle cx="32" cy="40" r="2" fill="#616161"/>
+  <path d="M 24 30 L 28 28" stroke="#616161" stroke-width="1"/>
+  <path d="M 38 28 L 42 32" stroke="#616161" stroke-width="1"/>
+  <text x="32" y="56" font-size="6" fill="#666" text-anchor="middle">COKE</text>
+</svg>

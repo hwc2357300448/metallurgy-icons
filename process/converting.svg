@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 吹炼 Converting -->
+  <ellipse cx="32" cy="48" rx="18" ry="6" fill="#555"/>
+  <rect x="14" y="24" width="36" height="24" fill="#ff8c42" stroke="#c44d00" stroke-width="2"/>
+  <ellipse cx="32" cy="24" rx="18" ry="6" fill="#ff9966"/>
+  <rect x="50" y="18" width="8" height="18" fill="#999" transform="rotate(-20 54 27)"/>
+  <polygon points="32,28 28,32 32,36 36,32" fill="#ffeb3b" opacity="0.8"/>
+</svg>

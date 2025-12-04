@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 筛分机 Screen -->
+  <defs>
+    <linearGradient id="screenGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#9e9e9e;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#616161;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 筛框 -->
+  <rect x="10" y="24" width="44" height="22" rx="2" fill="url(#screenGrad)" stroke="#424242" stroke-width="2" transform="rotate(-5 32 35)"/>
+  <!-- 筛网 -->
+  <rect x="14" y="27" width="36" height="16" fill="#757575" opacity="0.3" transform="rotate(-5 32 35)"/>
+  <!-- 网格 -->
+  <line x1="16" y1="29" x2="48" y2="27" stroke="#424242" stroke-width="0.5" opacity="0.5"/>
+  <line x1="16" y1="33" x2="48" y2="31" stroke="#424242" stroke-width="0.5" opacity="0.5"/>
+  <line x1="16" y1="37" x2="48" y2="35" stroke="#424242" stroke-width="0.5" opacity="0.5"/>
+  <line x1="16" y1="41" x2="48" y2="39" stroke="#424242" stroke-width="0.5" opacity="0.5"/>
+  <line x1="20" y1="27" x2="19" y2="43" stroke="#424242" stroke-width="0.5" opacity="0.5"/>
+  <line x1="26" y1="27" x2="25" y2="43" stroke="#424242" stroke-width="0.5" opacity="0.5"/>
+  <line x1="32" y1="27" x2="31" y2="43" stroke="#424242" stroke-width="0.5" opacity="0.5"/>
+  <line x1="38" y1="27" x2="37" y2="43" stroke="#424242" stroke-width="0.5" opacity="0.5"/>
+  <line x1="44" y1="27" x2="43" y2="43" stroke="#424242" stroke-width="0.5" opacity="0.5"/>
+  <!-- 进料 -->
+  <circle cx="24" cy="22" r="2" fill="#8d6e63" stroke="#5d4037" stroke-width="1"/>
+  <circle cx="30" cy="20" r="2.5" fill="#8d6e63" stroke="#5d4037" stroke-width="1"/>
+  <circle cx="36" cy="22" r="2" fill="#8d6e63" stroke="#5d4037" stroke-width="1"/>
+  <circle cx="42" cy="20" r="1.5" fill="#8d6e63" stroke="#5d4037" stroke-width="1"/>
+  <!-- 细料 -->
+  <circle cx="20" cy="48" r="1" fill="#a1887f" stroke="#6d4c41" stroke-width="0.5"/>
+  <circle cx="24" cy="50" r="0.8" fill="#a1887f" stroke="#6d4c41" stroke-width="0.5"/>
+  <circle cx="28" cy="49" r="0.8" fill="#a1887f" stroke="#6d4c41" stroke-width="0.5"/>
+  <circle cx="32" cy="50" r="1" fill="#a1887f" stroke="#6d4c41" stroke-width="0.5"/>
+  <!-- 粗料 -->
+  <circle cx="48" cy="38" r="2" fill="#795548" stroke="#5d4037" stroke-width="1"/>
+  <circle cx="52" cy="40" r="2.5" fill="#795548" stroke="#5d4037" stroke-width="1"/>
+  <circle cx="50" cy="44" r="2" fill="#795548" stroke="#5d4037" stroke-width="1"/>
+  <!-- 支架 -->
+  <line x1="12" y1="46" x2="8" y2="54" stroke="#666" stroke-width="3"/>
+  <line x1="52" y1="46" x2="56" y2="54" stroke="#666" stroke-width="3"/>
+  <!-- 振动指示 -->
+  <path d="M 4 32 Q 6 30 8 32" stroke="#f57c00" stroke-width="1.5" fill="none"/>
+  <path d="M 4 36 Q 6 34 8 36" stroke="#f57c00" stroke-width="1.5" fill="none"/>
+</svg>

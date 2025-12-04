@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 浇铸机 Casting Machine -->
+  <defs>
+    <linearGradient id="castGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff6f00;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#e65100;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 浇包 -->
+  <path d="M 18 16 L 16 28 Q 16 30 18 32 L 30 32 Q 32 30 32 28 L 30 16 Z" fill="url(#castGrad)" stroke="#bf360c" stroke-width="2"/>
+  <!-- 熔融金属 -->
+  <ellipse cx="24" cy="28" rx="6" ry="2" fill="#ffa726" opacity="0.9"/>
+  <ellipse cx="24" cy="26" rx="5" ry="1.5" fill="#ffb74d" opacity="0.7"/>
+  <!-- 浇包手柄 -->
+  <rect x="30" y="18" width="12" height="3" rx="1" fill="#666" stroke="#424242" stroke-width="1"/>
+  <circle cx="44" cy="19.5" r="2" fill="#757575" stroke="#424242" stroke-width="1"/>
+  <!-- 倾倒流 -->
+  <path d="M 18 32 Q 20 36 22 40 L 24 48" stroke="#ff6f00" stroke-width="3" fill="none" opacity="0.8"/>
+  <!-- 火花 -->
+  <circle cx="20" cy="38" r="0.8" fill="#ffeb3b" opacity="0.8"/>
+  <circle cx="23" cy="42" r="0.8" fill="#ffeb3b" opacity="0.8"/>
+  <circle cx="25" cy="46" r="0.8" fill="#ffeb3b" opacity="0.8"/>
+  <!-- 模具 -->
+  <rect x="14" y="48" width="20" height="10" rx="1" fill="#616161" stroke="#424242" stroke-width="2"/>
+  <rect x="16" y="50" width="16" height="6" fill="#333"/>
+  <!-- 铸锭 -->
+  <rect x="18" y="52" width="12" height="4" fill="#cd7f32" stroke="#8b5a00" stroke-width="1"/>
+  <rect x="18" y="52" width="12" height="1" fill="#ffa726" opacity="0.5"/>
+  <!-- 冷却水管 -->
+  <rect x="10" y="54" width="2" height="8" fill="#0277bd" stroke="#01579b" stroke-width="1"/>
+  <rect x="36" y="54" width="2" height="8" fill="#0277bd" stroke="#01579b" stroke-width="1"/>
+  <!-- 蒸汽 -->
+  <circle cx="12" cy="48" r="1.5" fill="#cfd8dc" opacity="0.6"/>
+  <circle cx="34" cy="48" r="1.5" fill="#cfd8dc" opacity="0.6"/>
+  <!-- 支架 -->
+  <line x1="14" y1="58" x2="10" y2="62" stroke="#666" stroke-width="2"/>
+  <line x1="34" y1="58" x2="38" y2="62" stroke="#666" stroke-width="2"/>
+  <line x1="10" y1="62" x2="38" y2="62" stroke="#666" stroke-width="3"/>
+</svg>

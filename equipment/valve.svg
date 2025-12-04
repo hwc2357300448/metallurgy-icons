@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 阀门 Valve -->
+  <defs>
+    <linearGradient id="valveGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#757575;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#424242;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 管道（左） -->
+  <rect x="4" y="28" width="20" height="8" fill="#546e7a" stroke="#37474f" stroke-width="1.5"/>
+  <!-- 管道（右） -->
+  <rect x="40" y="28" width="20" height="8" fill="#546e7a" stroke="#37474f" stroke-width="1.5"/>
+  <!-- 阀体 -->
+  <circle cx="32" cy="32" r="12" fill="url(#valveGrad)" stroke="#212121" stroke-width="2"/>
+  <!-- 阀芯 -->
+  <circle cx="32" cy="32" r="8" fill="#616161" opacity="0.6"/>
+  <path d="M 28 32 L 36 32" stroke="#212121" stroke-width="2"/>
+  <!-- 手轮 -->
+  <circle cx="32" cy="14" r="6" fill="#9e9e9e" stroke="#424242" stroke-width="1.5"/>
+  <circle cx="32" cy="14" r="4" fill="#bdbdbd"/>
+  <line x1="28" y1="14" x2="36" y2="14" stroke="#424242" stroke-width="1"/>
+  <line x1="32" y1="10" x2="32" y2="18" stroke="#424242" stroke-width="1"/>
+  <circle cx="28" cy="14" r="1.5" fill="#616161"/>
+  <circle cx="36" cy="14" r="1.5" fill="#616161"/>
+  <circle cx="32" cy="10" r="1.5" fill="#616161"/>
+  <circle cx="32" cy="18" r="1.5" fill="#616161"/>
+  <!-- 阀杆 -->
+  <rect x="30" y="18" width="4" height="8" fill="#757575" stroke="#424242" stroke-width="1"/>
+  <!-- 螺栓 -->
+  <circle cx="26" cy="26" r="1.5" fill="#333" stroke="#111" stroke-width="0.5"/>
+  <circle cx="38" cy="26" r="1.5" fill="#333" stroke="#111" stroke-width="0.5"/>
+  <circle cx="26" cy="38" r="1.5" fill="#333" stroke="#111" stroke-width="0.5"/>
+  <circle cx="38" cy="38" r="1.5" fill="#333" stroke="#111" stroke-width="0.5"/>
+  <!-- 开度指示 -->
+  <path d="M 32 32 L 36 28" stroke="#4caf50" stroke-width="2"/>
+  <text x="44" y="24" font-size="6" fill="#4caf50" font-weight="bold">OPEN</text>
+</svg>

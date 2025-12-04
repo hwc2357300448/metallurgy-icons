@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 铜精矿 Copper Concentrate -->
+  <polygon points="32,12 20,24 20,44 32,56 44,44 44,24" fill="#8d6e63" stroke="#5d4037" stroke-width="2"/>
+  <ellipse cx="32" cy="24" rx="12" ry="4" fill="#a1887f"/>
+  <circle cx="28" cy="32" r="2" fill="#cd7f32" opacity="0.8"/>
+  <circle cx="36" cy="34" r="2" fill="#cd7f32" opacity="0.8"/>
+  <circle cx="32" cy="38" r="2" fill="#cd7f32" opacity="0.8"/>
+  <circle cx="30" cy="44" r="1.5" fill="#ff6f00" opacity="0.6"/>
+  <circle cx="34" cy="42" r="1.5" fill="#ff6f00" opacity="0.6"/>
+  <text x="32" y="52" font-size="6" fill="#fff" text-anchor="middle" font-weight="bold">Cu 25%</text>
+</svg>

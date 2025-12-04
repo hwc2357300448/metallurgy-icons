@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 硫酸 Sulfuric Acid -->
+  <ellipse cx="32" cy="52" rx="14" ry="4" fill="#666"/>
+  <rect x="18" y="24" width="28" height="28" fill="#ffeb3b" stroke="#f57c00" stroke-width="2" opacity="0.7"/>
+  <ellipse cx="32" cy="24" rx="14" ry="4" fill="#fff59d"/>
+  <rect x="22" y="32" width="20" height="16" fill="#fdd835" opacity="0.6"/>
+  <text x="32" y="38" font-size="10" fill="#e65100" text-anchor="middle" font-weight="bold">H₂SO₄</text>
+  <text x="32" y="46" font-size="6" fill="#e65100" text-anchor="middle">98%</text>
+  <polygon points="12,20 16,20 14,16" fill="#f44336"/>
+  <text x="14" y="14" font-size="8" fill="#f44336" text-anchor="middle">!</text>
+</svg>

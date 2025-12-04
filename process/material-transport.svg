@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 物料输送 Material Transport -->
+  <path d="M 12 28 L 52 22 L 52 38 L 12 44 Z" fill="#616161" stroke="#212121" stroke-width="1.5"/>
+  <circle cx="24" cy="42" r="2" fill="#666"/>
+  <circle cx="36" cy="40" r="2" fill="#666"/>
+  <ellipse cx="20" cy="30" rx="3" ry="2" fill="#8d6e63"/>
+  <ellipse cx="28" cy="28" rx="3" ry="2" fill="#8d6e63"/>
+  <ellipse cx="36" cy="26" rx="3" ry="2" fill="#8d6e63"/>
+  <ellipse cx="44" cy="24" rx="3" ry="2" fill="#8d6e63"/>
+  <path d="M 40 18 L 50 18" stroke="#f57c00" stroke-width="2" marker-end="url(#arrow)"/>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#f57c00"/></marker></defs>
+</svg>

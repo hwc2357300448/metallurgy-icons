@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 助剂 Flux -->
+  <rect x="16" y="28" width="32" height="24" rx="2" fill="#fff" stroke="#999" stroke-width="2" opacity="0.9"/>
+  <ellipse cx="32" cy="38" rx="10" ry="3" fill="#e0e0e0" opacity="0.7"/>
+  <circle cx="26" cy="36" r="1.5" fill="#bdbdbd"/>
+  <circle cx="32" cy="38" r="2" fill="#bdbdbd"/>
+  <circle cx="38" cy="36" r="1.5" fill="#bdbdbd"/>
+  <circle cx="28" cy="42" r="1" fill="#9e9e9e"/>
+  <circle cx="36" cy="42" r="1" fill="#9e9e9e"/>
+  <text x="32" y="24" font-size="6" fill="#666" text-anchor="middle">FLUX</text>
+</svg>

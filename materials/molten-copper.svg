@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 铜液 Molten Copper -->
+  <path d="M 18 52 L 16 36 L 48 36 L 46 52 Z" fill="#666" stroke="#424242" stroke-width="2"/>
+  <ellipse cx="32" cy="48" rx="14" ry="4" fill="#ff6f00" opacity="0.9"/>
+  <ellipse cx="32" cy="44" rx="12" ry="3" fill="#ffa726" opacity="0.8"/>
+  <ellipse cx="32" cy="40" rx="10" ry="2" fill="#ffb74d" opacity="0.6"/>
+  <circle cx="28" cy="42" r="1" fill="#fff" opacity="0.5"/>
+  <circle cx="36" cy="44" r="1" fill="#fff" opacity="0.5"/>
+  <path d="M 26 32 L 28 28 L 30 32" stroke="#ff6f00" stroke-width="1.5" fill="none"/>
+  <path d="M 34 32 L 36 28 L 38 32" stroke="#ff6f00" stroke-width="1.5" fill="none"/>
+  <text x="32" y="24" font-size="8" fill="#ff5722" text-anchor="middle" font-weight="bold">1200°C</text>
+</svg>

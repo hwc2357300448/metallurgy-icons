@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 燃料 Fuel -->
+  <rect x="18" y="24" width="28" height="28" rx="2" fill="#ff5722" stroke="#d84315" stroke-width="2"/>
+  <rect x="22" y="28" width="20" height="20" fill="#ff6f00" opacity="0.4"/>
+  <polygon points="28,34 26,38 28,42" fill="#ffeb3b" opacity="0.8"/>
+  <polygon points="32,32 30,36 32,40" fill="#ffeb3b" opacity="0.8"/>
+  <polygon points="36,34 34,38 36,42" fill="#ffeb3b" opacity="0.8"/>
+  <rect x="28" y="16" width="8" height="8" fill="#666" stroke="#424242" stroke-width="1"/>
+  <circle cx="32" cy="20" r="2" fill="#888"/>
+  <text x="32" y="48" font-size="6" fill="#fff" text-anchor="middle" font-weight="bold">FUEL</text>
+</svg>

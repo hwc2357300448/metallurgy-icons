@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 环保标识 Environmental Sign -->
+  <circle cx="32" cy="32" r="20" fill="#4caf50" stroke="#388e3c" stroke-width="3"/>
+  <path d="M 32 16 Q 28 20 28 26 Q 28 32 32 36 Q 36 32 36 26 Q 36 20 32 16 Z" fill="#fff"/>
+  <path d="M 26 30 Q 24 34 26 38 Q 30 40 32 36 Q 30 34 26 30 Z" fill="#fff"/>
+  <path d="M 38 30 Q 40 34 38 38 Q 34 40 32 36 Q 34 34 38 30 Z" fill="#fff"/>
+  <text x="32" y="52" font-size="6" fill="#4caf50" text-anchor="middle" font-weight="bold">ECO</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 余热回收 Heat Recovery -->
+  <rect x="14" y="22" width="36" height="22" fill="#90a4ae" stroke="#546e7a" stroke-width="2"/>
+  <path d="M 18 28 Q 22 26 26 28 T 34 28 T 42 28" stroke="#ff5722" stroke-width="2" fill="none"/>
+  <path d="M 18 36 Q 22 34 26 36 T 34 36 T 42 36" stroke="#03a9f4" stroke-width="2" fill="none"/>
+  <rect x="6" y="24" width="10" height="4" fill="#ff5722"/>
+  <polygon points="6,26 2,26 4,24 4,28" fill="#ff6f00"/>
+  <rect x="48" y="34" width="10" height="4" fill="#03a9f4"/>
+  <polygon points="58,36 62,36 60,34 60,38" fill="#29b6f6"/>
+</svg>

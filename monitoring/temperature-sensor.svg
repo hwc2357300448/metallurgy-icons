@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 温度计 Temperature Sensor -->
+  <rect x="28" y="12" width="8" height="32" rx="4" fill="#fff" stroke="#999" stroke-width="2"/>
+  <circle cx="32" cy="48" r="8" fill="#e74c3c" stroke="#c0392b" stroke-width="2"/>
+  <rect x="30" y="16" width="4" height="28" fill="#e74c3c"/>
+  <line x1="36" y1="20" x2="40" y2="20" stroke="#666" stroke-width="1"/>
+  <line x1="36" y1="26" x2="40" y2="26" stroke="#666" stroke-width="1"/>
+  <line x1="36" y1="32" x2="40" y2="32" stroke="#666" stroke-width="1"/>
+  <line x1="36" y1="38" x2="40" y2="38" stroke="#666" stroke-width="1"/>
+  <text x="32" y="50" font-size="6" fill="#fff" text-anchor="middle" font-weight="bold">°C</text>
+</svg>

@@ -1,0 +1,26 @@
+{
+  "name": "@metallurgy-icons/vue",
+  "version": "1.0.0",
+  "description": "Vue component library for metallurgy industry icons (copper smelting)",
+  "main": "index.js",
+  "module": "index.js",
+  "author": "Metallurgy Icons Team",
+  "license": "MIT",
+  "keywords": [
+    "vue",
+    "icons",
+    "metallurgy",
+    "copper",
+    "smelting",
+    "industrial",
+    "svg"
+  ],
+  "peerDependencies": {
+    "vue": "^3.0.0"
+  },
+  "files": [
+    "index.js",
+    "MetallurgyIcon.vue",
+    "../core/icons.json"
+  ]
+}

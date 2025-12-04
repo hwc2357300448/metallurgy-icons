@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 硫精矿 Sulfur Concentrate -->
+  <polygon points="32,14 22,26 22,46 32,54 42,46 42,26" fill="#ffeb3b" stroke="#f57c00" stroke-width="2"/>
+  <ellipse cx="32" cy="26" rx="10" ry="3" fill="#fff59d"/>
+  <circle cx="28" cy="34" r="2" fill="#fdd835" opacity="0.8"/>
+  <circle cx="36" cy="36" r="2" fill="#fdd835" opacity="0.8"/>
+  <circle cx="32" cy="40" r="2" fill="#fdd835" opacity="0.8"/>
+  <circle cx="30" cy="46" r="1.5" fill="#f9a825" opacity="0.6"/>
+  <circle cx="34" cy="44" r="1.5" fill="#f9a825" opacity="0.6"/>
+  <text x="32" y="52" font-size="6" fill="#e65100" text-anchor="middle" font-weight="bold">S</text>
+</svg>

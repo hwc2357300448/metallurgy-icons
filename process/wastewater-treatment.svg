@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 废水处理 Wastewater Treatment -->
+  <rect x="14" y="24" width="36" height="28" fill="#0277bd" stroke="#01579b" stroke-width="2" opacity="0.7"/>
+  <rect x="18" y="32" width="28" height="16" fill="#03a9f4" opacity="0.5"/>
+  <circle cx="24" cy="38" r="2" fill="#795548" opacity="0.6"/>
+  <circle cx="32" cy="40" r="2" fill="#795548" opacity="0.6"/>
+  <circle cx="40" cy="38" r="2" fill="#795548" opacity="0.6"/>
+  <rect x="10" y="36" width="6" height="4" fill="#0288d1"/>
+  <rect x="48" y="36" width="6" height="4" fill="#4fc3f7"/>
+  <circle cx="28" cy="44" r="1" fill="#fff" opacity="0.5"/>
+  <circle cx="36" cy="44" r="1" fill="#fff" opacity="0.5"/>
+</svg>

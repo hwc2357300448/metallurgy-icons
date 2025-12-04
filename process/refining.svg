@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 精炼 Refining -->
+  <ellipse cx="32" cy="48" rx="16" ry="5" fill="#444"/>
+  <rect x="16" y="26" width="32" height="22" fill="#ff6f61" stroke="#d84315" stroke-width="2"/>
+  <ellipse cx="32" cy="26" rx="16" ry="5" fill="#ff8a65"/>
+  <ellipse cx="32" cy="38" rx="12" ry="3" fill="#ffab91" opacity="0.7"/>
+  <line x1="32" y1="16" x2="32" y2="38" stroke="#555" stroke-width="2"/>
+  <circle cx="32" cy="14" r="2" fill="#777"/>
+</svg>

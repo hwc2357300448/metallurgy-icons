@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 脱硫塔 Desulfurization Tower -->
+  <defs>
+    <linearGradient id="desulfGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#80cbc4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4db6ac;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 塔体 -->
+  <rect x="20" y="14" width="24" height="42" rx="2" fill="url(#desulfGrad)" stroke="#00897b" stroke-width="2"/>
+  <!-- 喷淋层 -->
+  <ellipse cx="32" cy="22" rx="10" ry="2" fill="#26a69a" opacity="0.6"/>
+  <ellipse cx="32" cy="28" rx="10" ry="2" fill="#26a69a" opacity="0.6"/>
+  <ellipse cx="32" cy="34" rx="10" ry="2" fill="#26a69a" opacity="0.6"/>
+  <!-- 喷嘴 -->
+  <rect x="26" y="20" width="2" height="4" fill="#004d40" stroke="#00251a" stroke-width="0.5"/>
+  <rect x="32" y="20" width="2" height="4" fill="#004d40" stroke="#00251a" stroke-width="0.5"/>
+  <rect x="38" y="20" width="2" height="4" fill="#004d40" stroke="#00251a" stroke-width="0.5"/>
+  <!-- 水滴 -->
+  <circle cx="28" cy="24" r="0.8" fill="#b2dfdb" opacity="0.8"/>
+  <circle cx="32" cy="26" r="0.8" fill="#b2dfdb" opacity="0.8"/>
+  <circle cx="36" cy="25" r="0.8" fill="#b2dfdb" opacity="0.8"/>
+  <circle cx="30" cy="30" r="0.8" fill="#b2dfdb" opacity="0.8"/>
+  <circle cx="34" cy="32" r="0.8" fill="#b2dfdb" opacity="0.8"/>
+  <!-- 进气口 -->
+  <rect x="8" y="44" width="14" height="6" fill="#ff9800" stroke="#f57c00" stroke-width="1"/>
+  <polygon points="8,47 4,47 6,44 6,50" fill="#ffb74d"/>
+  <text x="12" y="48" font-size="5" fill="#fff" text-anchor="middle">SO₂</text>
+  <!-- 出气口 -->
+  <rect x="42" y="10" width="14" height="6" fill="#4caf50" stroke="#388e3c" stroke-width="1"/>
+  <polygon points="56,13 60,13 58,10 58,16" fill="#81c784"/>
+  <!-- 排液口 -->
+  <polygon points="28,56 32,60 36,56" fill="#0277bd" stroke="#01579b" stroke-width="1"/>
+</svg>

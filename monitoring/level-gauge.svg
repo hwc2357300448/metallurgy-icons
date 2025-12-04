@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 液位计 Level Gauge -->
+  <rect x="20" y="16" width="24" height="40" rx="2" fill="#fff" stroke="#999" stroke-width="2" opacity="0.8"/>
+  <rect x="22" y="32" width="20" height="22" fill="#2196f3" opacity="0.5"/>
+  <line x1="22" y1="24" x2="26" y2="24" stroke="#666" stroke-width="1"/>
+  <line x1="22" y1="32" x2="26" y2="32" stroke="#666" stroke-width="1"/>
+  <line x1="22" y1="40" x2="26" y2="40" stroke="#666" stroke-width="1"/>
+  <line x1="22" y1="48" x2="26" y2="48" stroke="#666" stroke-width="1"/>
+  <text x="38" y="28" font-size="5" fill="#666">100%</text>
+  <text x="38" y="36" font-size="5" fill="#666">75%</text>
+  <text x="38" y="44" font-size="5" fill="#666">50%</text>
+  <text x="38" y="52" font-size="5" fill="#666">25%</text>
+</svg>

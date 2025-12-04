@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 泵 Pump -->
+  <defs>
+    <radialGradient id="pumpGrad">
+      <stop offset="0%" style="stop-color:#5c6bc0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3949ab;stop-opacity:1" />
+    </radialGradient>
+  </defs>
+  <!-- 泵壳 -->
+  <circle cx="32" cy="32" r="16" fill="url(#pumpGrad)" stroke="#1a237e" stroke-width="2"/>
+  <!-- 叶轮 -->
+  <circle cx="32" cy="32" r="10" fill="#7986cb" opacity="0.6"/>
+  <path d="M 32 32 L 38 26" stroke="#283593" stroke-width="2"/>
+  <path d="M 32 32 L 38 38" stroke="#283593" stroke-width="2"/>
+  <path d="M 32 32 L 26 38" stroke="#283593" stroke-width="2"/>
+  <path d="M 32 32 L 26 26" stroke="#283593" stroke-width="2"/>
+  <!-- 叶片 -->
+  <path d="M 36 28 Q 40 28 42 30" stroke="#3949ab" stroke-width="2" fill="none"/>
+  <path d="M 36 36 Q 40 36 42 34" stroke="#3949ab" stroke-width="2" fill="none"/>
+  <path d="M 28 36 Q 24 36 22 34" stroke="#3949ab" stroke-width="2" fill="none"/>
+  <path d="M 28 28 Q 24 28 22 30" stroke="#3949ab" stroke-width="2" fill="none"/>
+  <!-- 轴 -->
+  <circle cx="32" cy="32" r="3" fill="#424242" stroke="#212121" stroke-width="1"/>
+  <!-- 进口 -->
+  <rect x="8" y="28" width="10" height="8" fill="#1976d2" stroke="#0d47a1" stroke-width="1.5"/>
+  <polygon points="8,32 4,32 6,28 6,36" fill="#2196f3"/>
+  <text x="12" y="33" font-size="5" fill="#fff" text-anchor="middle">IN</text>
+  <!-- 出口 -->
+  <rect x="46" y="20" width="10" height="8" fill="#1976d2" stroke="#0d47a1" stroke-width="1.5"/>
+  <polygon points="56,24 60,24 58,20 58,28" fill="#2196f3"/>
+  <text x="50" y="25" font-size="5" fill="#fff" text-anchor="middle">OUT</text>
+  <!-- 电机连接 -->
+  <rect x="28" y="48" width="8" height="8" rx="1" fill="#424242" stroke="#212121" stroke-width="1.5"/>
+  <text x="32" y="53" font-size="6" fill="#ffeb3b" text-anchor="middle" font-weight="bold">M</text>
+  <!-- 联轴器 -->
+  <rect x="30" y="44" width="4" height="6" fill="#666" stroke="#424242" stroke-width="1"/>
+</svg>

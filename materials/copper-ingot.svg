@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 铜锭 Copper Ingot -->
+  <defs>
+    <linearGradient id="ingotGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff8c42;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#cd7f32;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5a00;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <polygon points="16,36 20,24 44,24 48,36 44,48 20,48" fill="url(#ingotGrad)" stroke="#8b5a00" stroke-width="2"/>
+  <ellipse cx="32" cy="24" rx="12" ry="4" fill="#ff8c42"/>
+  <ellipse cx="32" cy="48" rx="12" ry="4" fill="#8b5a00"/>
+  <rect x="20" y="32" width="24" height="2" fill="#ff8c42" opacity="0.5"/>
+  <text x="32" y="38" font-size="8" fill="#fff" text-anchor="middle" font-weight="bold">Cu</text>
+</svg>

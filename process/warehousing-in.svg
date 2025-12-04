@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <!-- 入库 Warehousing In -->
+  <rect x="16" y="24" width="32" height="28" fill="#78909c" stroke="#546e7a" stroke-width="2"/>
+  <polygon points="16,24 32,16 48,24" fill="#90a4ae"/>
+  <rect x="28" y="36" width="8" height="16" fill="#546e7a"/>
+  <rect x="20" y="32" width="6" height="6" fill="#607d8b"/>
+  <rect x="38" y="32" width="6" height="6" fill="#607d8b"/>
+  <path d="M 8 40 L 16 40" stroke="#4caf50" stroke-width="2" marker-end="url(#arrowIn)"/>
+  <defs><marker id="arrowIn" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><polygon points="0 0, 8 3, 0 6" fill="#4caf50"/></marker></defs>
+</svg>
