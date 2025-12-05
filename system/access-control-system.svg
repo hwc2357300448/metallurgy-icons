@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="accessGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#16A085;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#138D75;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="16" width="40" height="32" rx="3" fill="url(#accessGrad)"/>
+  <rect x="20" y="24" width="24" height="20" rx="2" fill="#fff" opacity="0.8"/>
+  <circle cx="32" cy="30" r="4" fill="url(#accessGrad)"/>
+  <path d="M 26 36 Q 26 34 32 34 Q 38 34 38 36 L 38 40 L 26 40 Z" fill="url(#accessGrad)"/>
+  <rect x="30" y="38" width="4" height="4" rx="1" fill="#fff" opacity="0.6"/>
+  <text x="32" y="14" font-size="5" fill="url(#accessGrad)" text-anchor="middle" font-weight="bold">ACCESS</text>
+</svg>

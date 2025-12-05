@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="forkliftGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFA726;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FB8C00;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 车身 -->
+  <rect x="20" y="30" width="28" height="16" fill="url(#forkliftGrad)" rx="2"/>
+  <!-- 驾驶室 -->
+  <rect x="32" y="22" width="12" height="8" fill="url(#forkliftGrad)" rx="1"/>
+  <!-- 前轮 -->
+  <circle cx="24" cy="50" r="5" fill="#424242"/>
+  <circle cx="24" cy="50" r="3" fill="#757575"/>
+  <!-- 后轮 -->
+  <circle cx="44" cy="50" r="5" fill="#424242"/>
+  <circle cx="44" cy="50" r="3" fill="#757575"/>
+  <!-- 货叉支架 -->
+  <rect x="12" y="20" width="4" height="26" fill="#666"/>
+  <!-- 货叉 -->
+  <rect x="8" y="38" width="12" height="2" fill="#888" rx="1"/>
+  <rect x="8" y="42" width="12" height="2" fill="#888" rx="1"/>
+</svg>

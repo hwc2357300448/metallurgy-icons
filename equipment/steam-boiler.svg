@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="boilerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#EF5350;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D32F2F;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 锅炉主体 -->
+  <ellipse cx="32" cy="36" rx="20" ry="24" fill="url(#boilerGrad)"/>
+  <ellipse cx="32" cy="12" rx="20" ry="4" fill="#C62828"/>
+  <!-- 水位线 -->
+  <line x1="14" y1="36" x2="50" y2="36" stroke="#2196F3" stroke-width="2" opacity="0.6"/>
+  <!-- 火焰 -->
+  <path d="M 28 48 Q 32 44 36 48" fill="#FF9800"/>
+  <path d="M 26 52 Q 32 46 38 52" fill="#FFC107"/>
+  <!-- 蒸汽管 -->
+  <rect x="30" y="4" width="4" height="8" fill="#757575"/>
+  <!-- 蒸汽 -->
+  <circle cx="28" cy="4" r="2" fill="#B0BEC5" opacity="0.6"/>
+  <circle cx="32" cy="2" r="2.5" fill="#B0BEC5" opacity="0.5"/>
+  <circle cx="36" cy="4" r="2" fill="#B0BEC5" opacity="0.6"/>
+  <!-- 压力表 -->
+  <circle cx="48" cy="24" r="5" fill="#424242"/>
+  <circle cx="48" cy="24" r="4" fill="#FFF"/>
+  <path d="M 48 24 L 50 22" stroke="#F44336" stroke-width="1.5"/>
+  <!-- 安全阀 -->
+  <rect x="18" y="8" width="4" height="4" fill="#FFB74D"/>
+  <!-- 底座 -->
+  <rect x="10" y="58" width="44" height="4" fill="#616161" rx="2"/>
+</svg>

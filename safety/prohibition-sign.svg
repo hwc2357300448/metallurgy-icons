@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="prohibitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E74C3C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C0392B;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="prohibitGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ECF0F1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#BDC3C7;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 外圆 -->
+  <circle cx="32" cy="32" r="24" fill="url(#prohibitGrad)"/>
+  <circle cx="32" cy="32" r="22" fill="#fff"/>
+  <circle cx="32" cy="32" r="20" fill="none" stroke="url(#prohibitGrad)" stroke-width="4"/>
+  <!-- 斜杠 -->
+  <line x1="18" y1="18" x2="46" y2="46" stroke="url(#prohibitGrad)" stroke-width="4" stroke-linecap="round"/>
+  <!-- 高光效果 -->
+  <path d="M 20 16 Q 16 20 14 26" fill="none" stroke="#fff" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+  <!-- 阴影 -->
+  <ellipse cx="32" cy="56" rx="20" ry="4" fill="#000" opacity="0.2"/>
+  <!-- 边框高光 -->
+  <circle cx="32" cy="32" r="23" fill="none" stroke="#fff" stroke-width="1" opacity="0.3"/>
+</svg>

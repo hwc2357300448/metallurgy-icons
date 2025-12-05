@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="emergGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF4757;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D32F2F;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="emergGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFA502;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF6348;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 警报灯底座 -->
+  <ellipse cx="32" cy="48" rx="16" ry="4" fill="url(#emergGrad)"/>
+  <rect x="30" y="38" width="4" height="10" fill="url(#emergGrad)"/>
+  <!-- 警报灯罩 -->
+  <path d="M 20 38 Q 20 28 32 28 Q 44 28 44 38 Z" fill="url(#emergGrad2)"/>
+  <ellipse cx="32" cy="38" rx="12" ry="3" fill="url(#emergGrad)" opacity="0.3"/>
+  <!-- 闪光效果 -->
+  <path d="M 32 30 L 28 34 L 30 34 L 28 38 L 32 34 L 30 34 Z" fill="#fff" opacity="0.8"/>
+  <!-- 警报波纹 -->
+  <path d="M 12 20 Q 12 12 20 12" fill="none" stroke="url(#emergGrad2)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 8 24 Q 8 10 22 10" fill="none" stroke="url(#emergGrad2)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <path d="M 52 20 Q 52 12 44 12" fill="none" stroke="url(#emergGrad2)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 56 24 Q 56 10 42 10" fill="none" stroke="url(#emergGrad2)" stroke-width="2" stroke-linecap="round" opacity="0.6"/>
+  <!-- 感叹号 -->
+  <rect x="30" y="14" width="4" height="8" rx="2" fill="url(#emergGrad)"/>
+  <circle cx="32" cy="25" r="2" fill="url(#emergGrad)"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="exitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2ECC71;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#27AE60;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="exitGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#A8E6CF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#56AB91;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 标识牌背景 -->
+  <rect x="8" y="16" width="48" height="32" rx="3" fill="url(#exitGrad)"/>
+  <!-- 人形 -->
+  <circle cx="24" cy="26" r="3" fill="#fff"/>
+  <line x1="24" y1="29" x2="24" y2="36" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24" y1="31" x2="20" y2="34" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24" y1="31" x2="28" y2="34" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24" y1="36" x2="20" y2="42" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="24" y1="36" x2="28" y2="42" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+  <!-- 门框 -->
+  <rect x="36" y="24" width="14" height="20" rx="1" fill="none" stroke="#fff" stroke-width="2"/>
+  <line x1="43" y1="24" x2="43" y2="44" stroke="#fff" stroke-width="2"/>
+  <!-- 箭头 -->
+  <path d="M 30 32 L 36 32 L 34 30 M 36 32 L 34 34" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- 发光效果 -->
+  <rect x="8" y="16" width="48" height="32" rx="3" fill="url(#exitGrad2)" opacity="0.3"/>
+  <!-- 边框高光 -->
+  <rect x="8" y="16" width="48" height="2" rx="1" fill="#fff" opacity="0.4"/>
+  <rect x="8" y="16" width="2" height="32" rx="1" fill="#fff" opacity="0.3"/>
+</svg>

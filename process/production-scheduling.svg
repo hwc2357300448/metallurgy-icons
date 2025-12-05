@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="schedGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667EEA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4C51BF;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="schedGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#48BB78;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2F855A;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 日历背景 -->
+  <rect x="12" y="16" width="40" height="36" rx="3" fill="none" stroke="url(#schedGrad)" stroke-width="2"/>
+  <rect x="12" y="16" width="40" height="8" rx="3" fill="url(#schedGrad)"/>
+  <!-- 日历孔 -->
+  <circle cx="20" cy="20" r="2" fill="#fff"/>
+  <circle cx="32" cy="20" r="2" fill="#fff"/>
+  <circle cx="44" cy="20" r="2" fill="#fff"/>
+  <!-- 日期格子 -->
+  <rect x="16" y="28" width="6" height="6" rx="1" fill="url(#schedGrad2)"/>
+  <rect x="25" y="28" width="6" height="6" rx="1" fill="url(#schedGrad)" opacity="0.3"/>
+  <rect x="34" y="28" width="6" height="6" rx="1" fill="url(#schedGrad)" opacity="0.3"/>
+  <rect x="43" y="28" width="6" height="6" rx="1" fill="url(#schedGrad)" opacity="0.3"/>
+
+  <rect x="16" y="37" width="6" height="6" rx="1" fill="url(#schedGrad)" opacity="0.3"/>
+  <rect x="25" y="37" width="6" height="6" rx="1" fill="url(#schedGrad2)"/>
+  <rect x="34" y="37" width="6" height="6" rx="1" fill="url(#schedGrad)" opacity="0.3"/>
+  <rect x="43" y="37" width="6" height="6" rx="1" fill="url(#schedGrad2)"/>
+
+  <rect x="16" y="46" width="6" height="6" rx="1" fill="url(#schedGrad)" opacity="0.3"/>
+  <rect x="25" y="46" width="6" height="6" rx="1" fill="url(#schedGrad)" opacity="0.3"/>
+  <rect x="34" y="46" width="6" height="6" rx="1" fill="url(#schedGrad2)"/>
+  <rect x="43" y="46" width="6" height="6" rx="1" fill="url(#schedGrad)" opacity="0.3"/>
+  <!-- 时钟 -->
+  <circle cx="48" cy="12" r="8" fill="url(#schedGrad2)"/>
+  <circle cx="48" cy="12" r="6" fill="#fff"/>
+  <line x1="48" y1="12" x2="48" y2="9" stroke="url(#schedGrad2)" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="48" y1="12" x2="50.5" y2="12" stroke="url(#schedGrad2)" stroke-width="1.5" stroke-linecap="round"/>
+</svg>

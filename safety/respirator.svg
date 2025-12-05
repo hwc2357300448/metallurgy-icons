@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="respGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E74C3C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C0392B;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="respGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#95A5A6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7F8C8D;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 面罩主体 -->
+  <path d="M 32 20 Q 20 22 16 30 Q 14 36 16 42 Q 20 48 32 50 Q 44 48 48 42 Q 50 36 48 30 Q 44 22 32 20 Z" fill="url(#respGrad2)"/>
+  <!-- 透明视窗 -->
+  <ellipse cx="32" cy="32" rx="12" ry="10" fill="#5DADE2" opacity="0.3"/>
+  <ellipse cx="32" cy="32" rx="11" ry="9" fill="none" stroke="url(#respGrad2)" stroke-width="1.5"/>
+  <!-- 过滤器 -->
+  <ellipse cx="20" cy="40" rx="6" ry="8" fill="url(#respGrad)"/>
+  <ellipse cx="44" cy="40" rx="6" ry="8" fill="url(#respGrad)"/>
+  <!-- 过滤器纹理 -->
+  <line x1="18" y1="36" x2="22" y2="36" stroke="#C0392B" stroke-width="1"/>
+  <line x1="18" y1="40" x2="22" y2="40" stroke="#C0392B" stroke-width="1"/>
+  <line x1="18" y1="44" x2="22" y2="44" stroke="#C0392B" stroke-width="1"/>
+  <line x1="42" y1="36" x2="46" y2="36" stroke="#C0392B" stroke-width="1"/>
+  <line x1="42" y1="40" x2="46" y2="40" stroke="#C0392B" stroke-width="1"/>
+  <line x1="42" y1="44" x2="46" y2="44" stroke="#C0392B" stroke-width="1"/>
+  <!-- 呼吸阀 -->
+  <circle cx="32" cy="46" r="3" fill="url(#respGrad)"/>
+  <circle cx="32" cy="46" r="2" fill="#C0392B"/>
+  <circle cx="32" cy="46" r="1" fill="#E74C3C"/>
+  <!-- 头带 -->
+  <path d="M 16 26 Q 10 24 6 26" fill="none" stroke="url(#respGrad2)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 48 26 Q 54 24 58 26" fill="none" stroke="url(#respGrad2)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 16 38 Q 10 40 6 38" fill="none" stroke="url(#respGrad2)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 48 38 Q 54 40 58 38" fill="none" stroke="url(#respGrad2)" stroke-width="2" stroke-linecap="round"/>
+  <!-- 高光 -->
+  <ellipse cx="28" cy="28" rx="4" ry="3" fill="#fff" opacity="0.5"/>
+  <!-- 安全标识 -->
+  <circle cx="32" cy="24" r="3" fill="#F39C12"/>
+  <text x="32" y="26.5" font-size="3" fill="#fff" text-anchor="middle" font-weight="bold">N95</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="alloyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4A574;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#C0C0C0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B87333;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="alloyGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 合金锭主体 -->
+  <path d="M 20 35 L 16 45 L 48 45 L 44 35 Z" fill="url(#alloyGrad)"/>
+  <path d="M 20 35 L 32 25 L 44 35 Z" fill="url(#alloyGrad)"/>
+  <!-- 顶面 -->
+  <ellipse cx="32" cy="25" rx="12" ry="4" fill="url(#alloyGrad2)"/>
+  <!-- 侧面纹理 -->
+  <line x1="24" y1="30" x2="20" y2="40" stroke="#8B4513" stroke-width="0.5" opacity="0.3"/>
+  <line x1="28" y1="28" x2="24" y2="42" stroke="#8B4513" stroke-width="0.5" opacity="0.3"/>
+  <line x1="32" y1="27" x2="28" y2="43" stroke="#8B4513" stroke-width="0.5" opacity="0.3"/>
+  <line x1="36" y1="28" x2="32" y2="43" stroke="#8B4513" stroke-width="0.5" opacity="0.3"/>
+  <line x1="40" y1="30" x2="36" y2="42" stroke="#8B4513" stroke-width="0.5" opacity="0.3"/>
+  <!-- 高光 -->
+  <ellipse cx="28" cy="25" rx="4" ry="1.5" fill="#fff" opacity="0.5"/>
+  <path d="M 22 36 L 26 32 L 30 36" fill="#fff" opacity="0.2"/>
+  <!-- 底部阴影 -->
+  <ellipse cx="32" cy="45" rx="16" ry="3" fill="#000" opacity="0.2"/>
+  <!-- 合金标记 -->
+  <circle cx="32" cy="25" r="3" fill="none" stroke="#fff" stroke-width="1" opacity="0.6"/>
+  <text x="32" y="27" font-size="3" fill="#fff" text-anchor="middle" font-weight="bold">Cu</text>
+</svg>

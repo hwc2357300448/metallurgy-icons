@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="timelineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9B59B6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8E44AD;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <line x1="12" y1="32" x2="52" y2="32" stroke="url(#timelineGrad)" stroke-width="3"/>
+  <circle cx="16" cy="32" r="4" fill="url(#timelineGrad)"/>
+  <circle cx="28" cy="32" r="4" fill="url(#timelineGrad)"/>
+  <circle cx="40" cy="32" r="4" fill="url(#timelineGrad)"/>
+  <circle cx="52" cy="32" r="4" fill="url(#timelineGrad)"/>
+  <line x1="16" y1="28" x2="16" y2="20" stroke="url(#timelineGrad)" stroke-width="2"/>
+  <line x1="28" y1="36" x2="28" y2="44" stroke="url(#timelineGrad)" stroke-width="2"/>
+  <line x1="40" y1="28" x2="40" y2="20" stroke="url(#timelineGrad)" stroke-width="2"/>
+  <line x1="52" y1="36" x2="52" y2="44" stroke="url(#timelineGrad)" stroke-width="2"/>
+</svg>

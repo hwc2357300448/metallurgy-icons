@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="glovesGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F39C12;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E67E22;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="glovesGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5B041;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F39C12;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 左手套 -->
+  <!-- 手掌 -->
+  <path d="M 12 32 L 12 48 Q 12 52 16 52 L 22 52 Q 26 52 26 48 L 26 36" fill="url(#glovesGrad)"/>
+  <!-- 拇指 -->
+  <path d="M 12 32 L 8 28 Q 6 26 6 24 Q 6 22 8 22 Q 10 22 12 24 L 14 28" fill="url(#glovesGrad)"/>
+  <!-- 手指 -->
+  <rect x="14" y="20" width="3" height="12" rx="1.5" fill="url(#glovesGrad)"/>
+  <rect x="18" y="18" width="3" height="14" rx="1.5" fill="url(#glovesGrad)"/>
+  <rect x="22" y="20" width="3" height="12" rx="1.5" fill="url(#glovesGrad)"/>
+  <rect x="26" y="22" width="3" height="10" rx="1.5" fill="url(#glovesGrad)"/>
+
+  <!-- 右手套 -->
+  <!-- 手掌 -->
+  <path d="M 52 32 L 52 48 Q 52 52 48 52 L 42 52 Q 38 52 38 48 L 38 36" fill="url(#glovesGrad)"/>
+  <!-- 拇指 -->
+  <path d="M 52 32 L 56 28 Q 58 26 58 24 Q 58 22 56 22 Q 54 22 52 24 L 50 28" fill="url(#glovesGrad)"/>
+  <!-- 手指 -->
+  <rect x="47" y="20" width="3" height="12" rx="1.5" fill="url(#glovesGrad)"/>
+  <rect x="43" y="18" width="3" height="14" rx="1.5" fill="url(#glovesGrad)"/>
+  <rect x="39" y="20" width="3" height="12" rx="1.5" fill="url(#glovesGrad)"/>
+  <rect x="35" y="22" width="3" height="10" rx="1.5" fill="url(#glovesGrad)"/>
+
+  <!-- 高光 -->
+  <ellipse cx="16" cy="38" rx="3" ry="5" fill="url(#glovesGrad2)" opacity="0.5"/>
+  <ellipse cx="48" cy="38" rx="3" ry="5" fill="url(#glovesGrad2)" opacity="0.5"/>
+
+  <!-- 袖口纹理 -->
+  <line x1="12" y1="50" x2="26" y2="50" stroke="url(#glovesGrad2)" stroke-width="1"/>
+  <line x1="38" y1="50" x2="52" y2="50" stroke="url(#glovesGrad2)" stroke-width="1"/>
+</svg>

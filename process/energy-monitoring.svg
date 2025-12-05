@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="energyGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFC837;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8008;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="energyGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4FACFE;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00F2FE;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 显示屏 -->
+  <rect x="14" y="18" width="36" height="28" rx="3" fill="none" stroke="url(#energyGrad2)" stroke-width="2"/>
+  <rect x="16" y="20" width="32" height="24" rx="2" fill="url(#energyGrad2)" opacity="0.1"/>
+  <!-- 闪电图标 -->
+  <path d="M 32 24 L 28 32 L 32 32 L 30 40 L 36 30 L 32 30 Z" fill="url(#energyGrad)"/>
+  <!-- 能耗曲线 -->
+  <polyline points="18,38 22,35 26,36 30,32 34,34 38,30 42,33 46,31" fill="none" stroke="url(#energyGrad2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- 底座 -->
+  <rect x="28" y="46" width="8" height="4" rx="1" fill="url(#energyGrad2)"/>
+  <rect x="22" y="50" width="20" height="2" rx="1" fill="url(#energyGrad2)"/>
+  <!-- 指示灯 -->
+  <circle cx="46" cy="22" r="2" fill="url(#energyGrad)"/>
+  <circle cx="46" cy="22" r="3" fill="url(#energyGrad)" opacity="0.3"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="userGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667EEA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4C51BF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="32" cy="24" r="10" fill="url(#userGrad)"/>
+  <path d="M 16 48 Q 16 36 32 36 Q 48 36 48 48 L 48 52 L 16 52 Z" fill="url(#userGrad)"/>
+  <circle cx="32" cy="24" r="8" fill="#fff" opacity="0.3"/>
+  <ellipse cx="32" cy="22" rx="3" ry="4" fill="#fff" opacity="0.5"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="uploadGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2ECC71;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#27AE60;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <line x1="32" y1="42" x2="32" y2="14" stroke="url(#uploadGrad)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M 22 22 L 32 12 L 42 22" fill="none" stroke="url(#uploadGrad)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="16" y1="48" x2="48" y2="48" stroke="url(#uploadGrad)" stroke-width="4" stroke-linecap="round"/>
+</svg>

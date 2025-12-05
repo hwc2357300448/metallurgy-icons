@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="analyticsGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4FACFE;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00F2FE;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="16" width="40" height="32" rx="3" fill="url(#analyticsGrad)"/>
+  <rect x="20" y="34" width="4" height="10" rx="1" fill="#fff" opacity="0.8"/>
+  <rect x="26" y="30" width="4" height="14" rx="1" fill="#fff" opacity="0.8"/>
+  <rect x="32" y="26" width="4" height="18" rx="1" fill="#fff" opacity="0.8"/>
+  <rect x="38" y="28" width="4" height="16" rx="1" fill="#fff" opacity="0.8"/>
+  <polyline points="22,32 28,28 34,24 40,26" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.6"/>
+  <text x="32" y="14" font-size="5" fill="url(#analyticsGrad)" text-anchor="middle" font-weight="bold">ANALYTICS</text>
+</svg>

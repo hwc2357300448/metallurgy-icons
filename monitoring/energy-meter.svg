@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="meterGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#34495E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2C3E50;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="meterGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3498DB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2980B9;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="meterGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2ECC71;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#27AE60;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 表盘外壳 -->
+  <rect x="14" y="12" width="36" height="40" rx="3" fill="url(#meterGrad)"/>
+  <!-- 显示屏 -->
+  <rect x="18" y="16" width="28" height="16" rx="2" fill="#000" opacity="0.8"/>
+  <!-- 数字显示 -->
+  <text x="32" y="27" font-size="8" fill="url(#meterGrad3)" text-anchor="middle" font-family="monospace" font-weight="bold">12345</text>
+  <text x="32" y="30" font-size="3" fill="url(#meterGrad2)" text-anchor="middle">kWh</text>
+  <!-- 指示灯 -->
+  <circle cx="22" cy="38" r="2" fill="url(#meterGrad3)"/>
+  <circle cx="32" cy="38" r="2" fill="url(#meterGrad2)"/>
+  <circle cx="42" cy="38" r="2" fill="#E74C3C"/>
+  <!-- 按钮 -->
+  <rect x="20" y="44" width="8" height="4" rx="1" fill="url(#meterGrad2)"/>
+  <rect x="36" y="44" width="8" height="4" rx="1" fill="url(#meterGrad2)"/>
+  <!-- 闪电图标 -->
+  <path d="M 24 20 L 22 24 L 24 24 L 22 28 L 26 24 L 24 24 Z" fill="url(#meterGrad3)" opacity="0.6"/>
+  <!-- 接线端子 -->
+  <circle cx="20" cy="10" r="2" fill="url(#meterGrad2)"/>
+  <circle cx="44" cy="10" r="2" fill="url(#meterGrad2)"/>
+</svg>

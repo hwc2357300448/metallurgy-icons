@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="pumpStationGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#26A69A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00897B;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 泵体 -->
+  <circle cx="32" cy="32" r="16" fill="url(#pumpStationGrad)"/>
+  <!-- 叶轮 -->
+  <circle cx="32" cy="32" r="10" fill="#00695C"/>
+  <path d="M 32 22 L 32 32 L 42 32" fill="none" stroke="#FFF" stroke-width="2"/>
+  <path d="M 32 32 L 22 32" fill="none" stroke="#FFF" stroke-width="2"/>
+  <path d="M 32 32 L 32 42" fill="none" stroke="#FFF" stroke-width="2"/>
+  <!-- 进水管 -->
+  <rect x="8" y="30" width="8" height="4" fill="#1976D2" rx="2"/>
+  <!-- 出水管 -->
+  <rect x="48" y="30" width="8" height="4" fill="#1976D2" rx="2"/>
+  <!-- 电机 -->
+  <rect x="26" y="8" width="12" height="10" fill="#757575" rx="2"/>
+  <circle cx="32" cy="13" r="2" fill="#FFB74D"/>
+  <!-- 传动轴 -->
+  <rect x="30" y="18" width="4" height="6" fill="#424242"/>
+  <!-- 底座 -->
+  <rect x="12" y="48" width="40" height="6" fill="#616161" rx="2"/>
+  <!-- 支架 -->
+  <rect x="14" y="44" width="4" height="4" fill="#424242"/>
+  <rect x="46" y="44" width="4" height="4" fill="#424242"/>
+</svg>

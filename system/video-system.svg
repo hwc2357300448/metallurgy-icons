@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="videoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#34495E;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2C3E50;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="16" width="40" height="32" rx="3" fill="url(#videoGrad)"/>
+  <rect x="16" y="22" width="24" height="20" rx="2" fill="#fff" opacity="0.8"/>
+  <circle cx="28" cy="32" r="4" fill="url(#videoGrad)" opacity="0.6"/>
+  <path d="M 40 28 L 46 24 L 46 40 L 40 36 Z" fill="#fff" opacity="0.8"/>
+  <circle cx="44" cy="22" r="2" fill="#E74C3C"/>
+  <text x="32" y="14" font-size="5" fill="url(#videoGrad)" text-anchor="middle" font-weight="bold">VIDEO</text>
+</svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="gogglesGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3498DB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2874A6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="gogglesGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5DADE2;stop-opacity:0.6" />
+      <stop offset="100%" style="stop-color:#3498DB;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  <!-- 左镜片 -->
+  <ellipse cx="22" cy="30" rx="10" ry="12" fill="url(#gogglesGrad2)"/>
+  <ellipse cx="22" cy="30" rx="9" ry="11" fill="none" stroke="url(#gogglesGrad)" stroke-width="2"/>
+  <!-- 右镜片 -->
+  <ellipse cx="42" cy="30" rx="10" ry="12" fill="url(#gogglesGrad2)"/>
+  <ellipse cx="42" cy="30" rx="9" ry="11" fill="none" stroke="url(#gogglesGrad)" stroke-width="2"/>
+  <!-- 鼻梁 -->
+  <path d="M 32 28 Q 32 26 32 28" fill="none" stroke="url(#gogglesGrad)" stroke-width="2"/>
+  <rect x="30" y="28" width="4" height="4" rx="2" fill="url(#gogglesGrad)"/>
+  <!-- 镜框 -->
+  <path d="M 12 30 Q 10 30 8 32" fill="none" stroke="url(#gogglesGrad)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 52 30 Q 54 30 56 32" fill="none" stroke="url(#gogglesGrad)" stroke-width="2" stroke-linecap="round"/>
+  <!-- 头带 -->
+  <path d="M 8 32 Q 6 36 6 40" fill="none" stroke="url(#gogglesGrad)" stroke-width="2" stroke-linecap="round"/>
+  <path d="M 56 32 Q 58 36 58 40" fill="none" stroke="url(#gogglesGrad)" stroke-width="2" stroke-linecap="round"/>
+  <!-- 高光 -->
+  <ellipse cx="20" cy="26" rx="3" ry="4" fill="#fff" opacity="0.6"/>
+  <ellipse cx="40" cy="26" rx="3" ry="4" fill="#fff" opacity="0.6"/>
+  <!-- 通风孔 -->
+  <circle cx="22" cy="40" r="1" fill="url(#gogglesGrad)" opacity="0.5"/>
+  <circle cx="26" cy="40" r="1" fill="url(#gogglesGrad)" opacity="0.5"/>
+  <circle cx="38" cy="40" r="1" fill="url(#gogglesGrad)" opacity="0.5"/>
+  <circle cx="42" cy="40" r="1" fill="url(#gogglesGrad)" opacity="0.5"/>
+</svg>

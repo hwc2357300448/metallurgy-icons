@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="procGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#9B59B6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8E44AD;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="16" width="40" height="32" rx="3" fill="url(#procGrad)"/>
+  <path d="M 24 26 L 22 28 L 22 42 L 42 42 L 42 28 L 40 26 Z" fill="#fff" opacity="0.8"/>
+  <rect x="26" y="22" width="12" height="4" rx="1" fill="#fff" opacity="0.8"/>
+  <circle cx="28" cy="32" r="2" fill="url(#procGrad)" opacity="0.6"/>
+  <circle cx="36" cy="32" r="2" fill="url(#procGrad)" opacity="0.6"/>
+  <circle cx="28" cy="38" r="2" fill="url(#procGrad)" opacity="0.6"/>
+  <text x="32" y="14" font-size="5" fill="url(#procGrad)" text-anchor="middle" font-weight="bold">PURCHASE</text>
+</svg>

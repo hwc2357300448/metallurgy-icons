@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="emissionGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#A8E6CF;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#56AB91;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="emissionGrad2" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" style="stop-color:#95A5A6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#7F8C8D;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 烟囱 -->
+  <rect x="24" y="30" width="16" height="24" fill="url(#emissionGrad2)"/>
+  <rect x="22" y="28" width="20" height="4" fill="url(#emissionGrad2)"/>
+  <rect x="20" y="52" width="24" height="4" fill="url(#emissionGrad2)"/>
+  <!-- 烟雾 -->
+  <path d="M 28 24 Q 26 20 28 16 Q 30 12 32 14 Q 34 12 36 16 Q 38 20 36 24" fill="url(#emissionGrad)" opacity="0.6"/>
+  <path d="M 30 18 Q 28 14 30 10 Q 32 6 34 8 Q 36 6 38 10 Q 40 14 38 18" fill="url(#emissionGrad)" opacity="0.4"/>
+  <path d="M 32 12 Q 30 8 32 4 Q 34 2 36 4 Q 38 2 40 6 Q 42 10 40 14" fill="url(#emissionGrad)" opacity="0.3"/>
+  <!-- 传感器 -->
+  <rect x="44" y="18" width="8" height="12" rx="2" fill="url(#emissionGrad)"/>
+  <circle cx="48" cy="22" r="2" fill="#fff"/>
+  <line x1="48" y1="26" x2="48" y2="28" stroke="#fff" stroke-width="1"/>
+  <line x1="46" y1="28" x2="50" y2="28" stroke="#fff" stroke-width="1"/>
+  <!-- 数据线 -->
+  <path d="M 44 24 Q 40 24 40 28" fill="none" stroke="url(#emissionGrad)" stroke-width="2" stroke-linecap="round"/>
+  <!-- 警示标志 -->
+  <circle cx="32" cy="42" r="4" fill="#fff" opacity="0.3"/>
+  <text x="32" y="45" font-size="6" fill="url(#emissionGrad)" text-anchor="middle" font-weight="bold">CO₂</text>
+</svg>

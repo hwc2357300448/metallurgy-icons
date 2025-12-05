@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="hydrantGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E74C3C;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C0392B;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="hydrantGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F39C12;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E67E22;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 底座 -->
+  <rect x="22" y="48" width="20" height="6" rx="2" fill="url(#hydrantGrad)"/>
+  <ellipse cx="32" cy="54" rx="12" ry="3" fill="#000" opacity="0.3"/>
+  <!-- 主体 -->
+  <rect x="26" y="28" width="12" height="20" rx="2" fill="url(#hydrantGrad)"/>
+  <!-- 顶部 -->
+  <rect x="24" y="24" width="16" height="6" rx="2" fill="url(#hydrantGrad)"/>
+  <circle cx="32" cy="20" r="4" fill="url(#hydrantGrad2)"/>
+  <circle cx="32" cy="20" r="2" fill="url(#hydrantGrad)"/>
+  <!-- 左侧出水口 -->
+  <rect x="14" y="34" width="12" height="6" rx="2" fill="url(#hydrantGrad)"/>
+  <circle cx="14" cy="37" r="3" fill="url(#hydrantGrad2)"/>
+  <circle cx="14" cy="37" r="1.5" fill="#34495E"/>
+  <!-- 右侧出水口 -->
+  <rect x="38" y="34" width="12" height="6" rx="2" fill="url(#hydrantGrad)"/>
+  <circle cx="50" cy="37" r="3" fill="url(#hydrantGrad2)"/>
+  <circle cx="50" cy="37" r="1.5" fill="#34495E"/>
+  <!-- 中间纹理 -->
+  <line x1="26" y1="32" x2="38" y2="32" stroke="#C0392B" stroke-width="1"/>
+  <line x1="26" y1="36" x2="38" y2="36" stroke="#C0392B" stroke-width="1"/>
+  <line x1="26" y1="40" x2="38" y2="40" stroke="#C0392B" stroke-width="1"/>
+  <line x1="26" y1="44" x2="38" y2="44" stroke="#C0392B" stroke-width="1"/>
+  <!-- 高光 -->
+  <rect x="28" y="30" width="3" height="16" rx="1" fill="#fff" opacity="0.2"/>
+  <!-- 标识 -->
+  <circle cx="32" cy="38" r="4" fill="#fff" opacity="0.8"/>
+  <text x="32" y="40.5" font-size="5" fill="url(#hydrantGrad)" text-anchor="middle" font-weight="bold">H</text>
+  <!-- 螺栓 -->
+  <circle cx="28" cy="26" r="1" fill="#F39C12"/>
+  <circle cx="36" cy="26" r="1" fill="#F39C12"/>
+</svg>

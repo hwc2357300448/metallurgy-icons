@@ -261,11 +261,11 @@
             <p class="subtitle">铜冶炼专业图标集 - Copper Smelting Industry Icons</p>
             <div class="stats">
                 <div class="stat-item">
-                    <div class="stat-number">103+</div>
+                    <div class="stat-number">213</div>
                     <div class="stat-label">专业图标</div>
                 </div>
                 <div class="stat-item">
-                    <div class="stat-number">5</div>
+                    <div class="stat-number">9</div>
                     <div class="stat-label">主要分类</div>
                 </div>
                 <div class="stat-item">
@@ -282,6 +282,10 @@
             <button class="nav-btn" onclick="filterCategory('materials')">原料产品</button>
             <button class="nav-btn" onclick="filterCategory('monitoring')">监测控制</button>
             <button class="nav-btn" onclick="filterCategory('safety')">安全环保</button>
+            <button class="nav-btn" onclick="filterCategory('system')">企业系统</button>
+            <button class="nav-btn" onclick="filterCategory('ui')">界面功能</button>
+            <button class="nav-btn" onclick="filterCategory('data')">数据展示</button>
+            <button class="nav-btn" onclick="filterCategory('status')">状态指示</button>
         </nav>
 
         <div class="content">
@@ -293,7 +297,7 @@
             <div class="category" data-category="equipment">
                 <h2 class="category-title">
                     ⚙️ 核心设备类
-                    <span class="category-badge">30个</span>
+                    <span class="category-badge">47个</span>
                 </h2>
                 <div class="icon-grid" id="equipment-grid"></div>
             </div>
@@ -302,7 +306,7 @@
             <div class="category" data-category="process">
                 <h2 class="category-title">
                     🔄 工艺流程类
-                    <span class="category-badge">25个</span>
+                    <span class="category-badge">35个</span>
                 </h2>
                 <div class="icon-grid" id="process-grid"></div>
             </div>
@@ -311,7 +315,7 @@
             <div class="category" data-category="materials">
                 <h2 class="category-title">
                     📦 原料产品类
-                    <span class="category-badge">20个</span>
+                    <span class="category-badge">28个</span>
                 </h2>
                 <div class="icon-grid" id="materials-grid"></div>
             </div>
@@ -320,7 +324,7 @@
             <div class="category" data-category="monitoring">
                 <h2 class="category-title">
                     📊 监测控制类
-                    <span class="category-badge">15个</span>
+                    <span class="category-badge">23个</span>
                 </h2>
                 <div class="icon-grid" id="monitoring-grid"></div>
             </div>
@@ -329,9 +333,45 @@
             <div class="category" data-category="safety">
                 <h2 class="category-title">
                     🛡️ 安全环保类
-                    <span class="category-badge">10个</span>
+                    <span class="category-badge">20个</span>
                 </h2>
                 <div class="icon-grid" id="safety-grid"></div>
+            </div>
+
+            <!-- 企业系统类 -->
+            <div class="category" data-category="system">
+                <h2 class="category-title">
+                    💼 企业系统类
+                    <span class="category-badge">20个</span>
+                </h2>
+                <div class="icon-grid" id="system-grid"></div>
+            </div>
+
+            <!-- 界面功能类 -->
+            <div class="category" data-category="ui">
+                <h2 class="category-title">
+                    🖥️ 界面功能类
+                    <span class="category-badge">20个</span>
+                </h2>
+                <div class="icon-grid" id="ui-grid"></div>
+            </div>
+
+            <!-- 数据展示类 -->
+            <div class="category" data-category="data">
+                <h2 class="category-title">
+                    📈 数据展示类
+                    <span class="category-badge">10个</span>
+                </h2>
+                <div class="icon-grid" id="data-grid"></div>
+            </div>
+
+            <!-- 状态指示类 -->
+            <div class="category" data-category="status">
+                <h2 class="category-title">
+                    🚦 状态指示类
+                    <span class="category-badge">10个</span>
+                </h2>
+                <div class="icon-grid" id="status-grid"></div>
             </div>
         </div>
 
@@ -384,7 +424,22 @@
                 { name: '压缩机', file: 'compressor.svg' },
                 { name: '阀门', file: 'valve.svg' },
                 { name: '筛分机', file: 'screen.svg' },
-                { name: '浇铸机', file: 'casting-machine.svg' }
+                { name: '浇铸机', file: 'casting-machine.svg' },
+                { name: '天车', file: 'crane.svg' },
+                { name: '叉车', file: 'forklift.svg' },
+                { name: '变压器', file: 'transformer.svg' },
+                { name: '发电机', file: 'generator.svg' },
+                { name: '配电柜', file: 'distribution-cabinet.svg' },
+                { name: '空压机', file: 'air-compressor.svg' },
+                { name: '过滤器', file: 'filter.svg' },
+                { name: '分离器', file: 'separator.svg' },
+                { name: '干燥机', file: 'dryer.svg' },
+                { name: '冷水机', file: 'chiller.svg' },
+                { name: '蒸汽锅炉', file: 'steam-boiler.svg' },
+                { name: '水泵站', file: 'pump-station.svg' },
+                { name: '管道', file: 'pipeline.svg' },
+                { name: '料仓', file: 'hopper.svg' },
+                { name: '称重设备', file: 'weighing-scale.svg' }
             ],
             process: [
                 { name: '原料接收', file: 'receiving.svg' },
@@ -411,7 +466,17 @@
                 { name: '质检', file: 'quality-inspection.svg' },
                 { name: '入库', file: 'warehousing-in.svg' },
                 { name: '出库', file: 'warehousing-out.svg' },
-                { name: '运输', file: 'transportation.svg' }
+                { name: '运输', file: 'transportation.svg' },
+                { name: '取样', file: 'sampling.svg' },
+                { name: '化验', file: 'laboratory-test.svg' },
+                { name: '维修保养', file: 'maintenance.svg' },
+                { name: '设备巡检', file: 'equipment-inspection.svg' },
+                { name: '应急处理', file: 'emergency-response.svg' },
+                { name: '生产调度', file: 'production-scheduling.svg' },
+                { name: '能耗监控', file: 'energy-monitoring.svg' },
+                { name: '排放监控', file: 'emission-monitoring.svg' },
+                { name: '库存管理', file: 'inventory-management.svg' },
+                { name: '生产报表', file: 'production-report.svg' }
             ],
             materials: [
                 { name: '铜精矿', file: 'copper-concentrate.svg' },
@@ -433,7 +498,15 @@
                 { name: '铁精矿', file: 'iron-concentrate.svg' },
                 { name: '金银', file: 'gold-silver.svg' },
                 { name: '硫精矿', file: 'sulfur-concentrate.svg' },
-                { name: '废铜', file: 'scrap-copper.svg' }
+                { name: '废铜', file: 'scrap-copper.svg' },
+                { name: '铜板', file: 'copper-plate.svg' },
+                { name: '铜管', file: 'copper-tube.svg' },
+                { name: '铜线', file: 'copper-wire.svg' },
+                { name: '合金铜', file: 'copper-alloy.svg' },
+                { name: '冰铜', file: 'matte-copper.svg' },
+                { name: '粗铜', file: 'blister-copper.svg' },
+                { name: '水', file: 'water.svg' },
+                { name: '电力', file: 'electricity.svg' }
             ],
             monitoring: [
                 { name: '温度计', file: 'temperature-sensor.svg' },
@@ -450,7 +523,15 @@
                 { name: 'PLC控制', file: 'plc-control.svg' },
                 { name: 'DCS系统', file: 'dcs-system.svg' },
                 { name: '监控屏', file: 'monitor-screen.svg' },
-                { name: '手持终端', file: 'handheld-terminal.svg' }
+                { name: '手持终端', file: 'handheld-terminal.svg' },
+                { name: '能耗表', file: 'energy-meter.svg' },
+                { name: '振动传感器', file: 'vibration-sensor.svg' },
+                { name: '气体检测仪', file: 'gas-detector.svg' },
+                { name: '红外测温仪', file: 'infrared-thermometer.svg' },
+                { name: '电流表', file: 'ammeter.svg' },
+                { name: '电压表', file: 'voltmeter.svg' },
+                { name: '计量表', file: 'meter.svg' },
+                { name: '工业平板', file: 'industrial-tablet.svg' }
             ],
             safety: [
                 { name: '安全帽', file: 'safety-helmet.svg' },
@@ -463,7 +544,84 @@
                 { name: '噪音监测', file: 'noise-monitoring.svg' },
                 { name: '环保标识', file: 'environmental-sign.svg' },
                 { name: '危险警告', file: 'danger-warning.svg' },
-                { name: '辐射警告', file: 'radiation-warning.svg' }
+                { name: '辐射警告', file: 'radiation-warning.svg' },
+                { name: '防护眼镜', file: 'safety-goggles.svg' },
+                { name: '防护手套', file: 'safety-gloves.svg' },
+                { name: '防护鞋', file: 'safety-boots.svg' },
+                { name: '呼吸器', file: 'respirator.svg' },
+                { name: '急救箱', file: 'first-aid-kit.svg' },
+                { name: '消防栓', file: 'fire-hydrant.svg' },
+                { name: '安全出口', file: 'emergency-exit.svg' },
+                { name: '禁止标识', file: 'prohibition-sign.svg' },
+                { name: '高温警告', file: 'high-temperature-warning.svg' }
+            ],
+            system: [
+                { name: 'ERP系统', file: 'erp-system.svg' },
+                { name: 'MES系统', file: 'mes-system.svg' },
+                { name: 'OA系统', file: 'oa-system.svg' },
+                { name: 'WMS系统', file: 'wms-system.svg' },
+                { name: 'SCM系统', file: 'scm-system.svg' },
+                { name: 'CRM系统', file: 'crm-system.svg' },
+                { name: 'HRM系统', file: 'hrm-system.svg' },
+                { name: '财务系统', file: 'finance-system.svg' },
+                { name: '采购系统', file: 'procurement-system.svg' },
+                { name: '销售系统', file: 'sales-system.svg' },
+                { name: '质量管理', file: 'qms-system.svg' },
+                { name: '设备管理', file: 'ems-system.svg' },
+                { name: '能源管理', file: 'energy-system.svg' },
+                { name: '环保系统', file: 'environmental-system.svg' },
+                { name: '安全管理', file: 'safety-system.svg' },
+                { name: '生产调度', file: 'scheduling-system.svg' },
+                { name: '数据分析', file: 'analytics-system.svg' },
+                { name: '视频监控', file: 'video-system.svg' },
+                { name: '门禁系统', file: 'access-control-system.svg' },
+                { name: '巡检系统', file: 'inspection-system.svg' }
+            ],
+            ui: [
+                { name: '首页', file: 'home.svg' },
+                { name: '用户', file: 'user.svg' },
+                { name: '设置', file: 'settings.svg' },
+                { name: '搜索', file: 'search.svg' },
+                { name: '刷新', file: 'refresh.svg' },
+                { name: '下载', file: 'download.svg' },
+                { name: '上传', file: 'upload.svg' },
+                { name: '导出', file: 'export.svg' },
+                { name: '导入', file: 'import.svg' },
+                { name: '打印', file: 'print.svg' },
+                { name: '保存', file: 'save.svg' },
+                { name: '编辑', file: 'edit.svg' },
+                { name: '删除', file: 'delete.svg' },
+                { name: '添加', file: 'add.svg' },
+                { name: '关闭', file: 'close.svg' },
+                { name: '返回', file: 'back.svg' },
+                { name: '前进', file: 'forward.svg' },
+                { name: '帮助', file: 'help.svg' },
+                { name: '通知', file: 'notification.svg' },
+                { name: '消息', file: 'message.svg' }
+            ],
+            data: [
+                { name: '图表', file: 'chart.svg' },
+                { name: '表格', file: 'table.svg' },
+                { name: '列表', file: 'list.svg' },
+                { name: '卡片', file: 'card.svg' },
+                { name: '树形结构', file: 'tree.svg' },
+                { name: '时间轴', file: 'timeline.svg' },
+                { name: '进度条', file: 'progress.svg' },
+                { name: '统计', file: 'statistics.svg' },
+                { name: '趋势', file: 'trend.svg' },
+                { name: '对比', file: 'comparison.svg' }
+            ],
+            status: [
+                { name: '成功', file: 'success.svg' },
+                { name: '失败', file: 'error.svg' },
+                { name: '警告', file: 'warning.svg' },
+                { name: '信息', file: 'info.svg' },
+                { name: '运行中', file: 'running.svg' },
+                { name: '已停止', file: 'stopped.svg' },
+                { name: '待处理', file: 'pending.svg' },
+                { name: '已完成', file: 'completed.svg' },
+                { name: '在线', file: 'online.svg' },
+                { name: '离线', file: 'offline.svg' }
             ]
         };
 

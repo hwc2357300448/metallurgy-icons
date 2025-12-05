@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="schedSysGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667EEA;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#4C51BF;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="16" width="40" height="32" rx="3" fill="url(#schedSysGrad)"/>
+  <circle cx="32" cy="32" r="10" fill="#fff" opacity="0.8"/>
+  <line x1="32" y1="32" x2="32" y2="26" stroke="url(#schedSysGrad)" stroke-width="2" stroke-linecap="round"/>
+  <line x1="32" y1="32" x2="36" y2="34" stroke="url(#schedSysGrad)" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="32" cy="32" r="2" fill="url(#schedSysGrad)"/>
+  <rect x="18" y="20" width="4" height="2" rx="1" fill="#fff" opacity="0.6"/>
+  <rect x="40" y="20" width="4" height="2" rx="1" fill="#fff" opacity="0.6"/>
+  <text x="32" y="14" font-size="5" fill="url(#schedSysGrad)" text-anchor="middle" font-weight="bold">SCHEDULE</text>
+</svg>

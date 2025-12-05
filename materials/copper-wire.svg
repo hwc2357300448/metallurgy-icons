@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="wireGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#D4A574;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#B87333;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="wireGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E8C4A0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4A574;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- 线圈 -->
+  <ellipse cx="32" cy="32" rx="18" ry="20" fill="none" stroke="url(#wireGrad)" stroke-width="3"/>
+  <ellipse cx="32" cy="32" rx="12" ry="14" fill="none" stroke="url(#wireGrad)" stroke-width="3"/>
+  <ellipse cx="32" cy="32" rx="6" ry="8" fill="none" stroke="url(#wireGrad)" stroke-width="3"/>
+  <!-- 高光效果 -->
+  <path d="M 20 20 Q 18 24 18 32 Q 18 40 20 44" fill="none" stroke="url(#wireGrad2)" stroke-width="2" opacity="0.6"/>
+  <path d="M 26 22 Q 24 26 24 32 Q 24 38 26 42" fill="none" stroke="url(#wireGrad2)" stroke-width="2" opacity="0.6"/>
+  <!-- 铜线端头 -->
+  <rect x="48" y="30" width="8" height="4" rx="2" fill="url(#wireGrad)"/>
+  <line x1="50" y1="32" x2="56" y2="32" stroke="url(#wireGrad2)" stroke-width="1"/>
+  <!-- 连接线 -->
+  <path d="M 50 32 Q 44 32 42 32" fill="none" stroke="url(#wireGrad)" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- 光泽 -->
+  <ellipse cx="32" cy="20" rx="4" ry="2" fill="#fff" opacity="0.4"/>
+</svg>

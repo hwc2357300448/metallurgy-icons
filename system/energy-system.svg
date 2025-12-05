@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="energySysGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFC837;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8008;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <rect x="12" y="16" width="40" height="32" rx="3" fill="url(#energySysGrad)"/>
+  <path d="M 32 24 L 28 32 L 32 32 L 30 40 L 36 30 L 32 30 Z" fill="#fff" opacity="0.9"/>
+  <circle cx="32" cy="32" r="12" fill="none" stroke="#fff" stroke-width="2" opacity="0.4"/>
+  <text x="32" y="14" font-size="5" fill="url(#energySysGrad)" text-anchor="middle" font-weight="bold">ENERGY</text>
+</svg>

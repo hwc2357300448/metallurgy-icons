@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="notifGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F39C12;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E67E22;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <path d="M 32 12 L 32 16 Q 24 16 24 24 L 24 36 L 20 40 L 44 40 L 40 36 L 40 24 Q 40 16 32 16 Z" fill="url(#notifGrad)"/>
+  <path d="M 28 40 Q 28 44 32 44 Q 36 44 36 40" fill="url(#notifGrad)"/>
+  <circle cx="42" cy="18" r="6" fill="#E74C3C"/>
+  <text x="42" y="21" font-size="6" fill="#fff" text-anchor="middle" font-weight="bold">3</text>
+</svg>
